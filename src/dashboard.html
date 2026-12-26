@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workforce Analytics | People Operations</title>
+<style>
+:root { --surface:#fff; --bg:#edf2f5; --ink:#142c36; --muted:#59717a; --accent:#096b72; --accent2:#b84545; --line:#dce5e9; font-family: system-ui, sans-serif; color:var(--ink); }
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-size:14px}.shell{max-width:1250px;margin:auto;padding:28px}
+header{padding:25px 27px;background:#153b47;color:#fff;border-radius:16px;display:flex;justify-content:space-between;gap:25px;align-items:center}
+header h1{margin:0 0 6px;font-weight:650;font-size:clamp(24px,4vw,34px)} header p{margin:0;color:#c6dee3;line-height:1.5}.brand{font-size:11px;letter-spacing:.16em;font-weight:700;text-transform:uppercase;color:#a9d9d9} .tag{font-size:12px;line-height:1.4;padding:8px 14px;background:#315864;border:1px solid #628c95;border-radius:8px;text-align:center;white-space:nowrap}
+.filters{display:flex;gap:14px;align-items:center;flex-wrap:wrap;padding:18px 0}.filters label{font-weight:600;color:var(--muted)} select{border:1px solid #c3d4db;border-radius:7px;background:white;padding:9px 32px 9px 12px;margin-left:8px;max-width:100%;font:inherit;color:var(--ink)} select:focus{outline:3px solid #83ceca}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.card,.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;box-shadow:0 2px 4px #243d4807}
+.kpi-label{font-size:12px;font-weight:600;color:var(--muted)}.kpi-value{font-size:30px;font-weight:650;letter-spacing:-1px;margin:6px 0 2px}.kpi-note{font-size:12px;color:var(--muted);line-height:1.4}
+.grid{display:grid;grid-template-columns:1.25fr 1fr;gap:15px;margin-top:15px}.panel h2{margin:0 0 4px;font-size:18px}.panel p{margin:5px 0 15px;line-height:1.45;color:var(--muted)}
+.full{grid-column:1/-1}.chart{min-height:220px}.chart svg{display:block;width:100%;height:auto}.chart text{font-family:inherit;fill:#59717a;font-size:11px}.legend{display:flex;gap:16px;font-size:12px;color:var(--muted);flex-wrap:wrap}.dot{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px}.dot.hires{background:var(--accent)}.dot.exits{background:var(--accent2)}
+.bars{display:grid;gap:12px;margin-top:14px}.bar-row{display:grid;grid-template-columns:minmax(125px,180px) 1fr 70px;align-items:center;gap:10px;font-size:13px}.track{height:15px;background:#f0f5f6;border-radius:4px;overflow:hidden}.fill{height:100%;background:var(--accent);border-radius:4px}.bar-value{text-align:right;font-variant-numeric:tabular-nums;font-weight:650}
+.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px;white-space:nowrap}th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left}th{font-size:11px;letter-spacing:.06em;color:var(--muted);text-transform:uppercase;background:#f6f8f9}.focused td{font-weight:650;background:#e9f7f6}.guide{margin-top:15px;display:grid;grid-template-columns:1fr 1fr;gap:15px}.guide article{background:#dceceb;border-left:4px solid var(--accent);padding:13px 16px;border-radius:6px}.guide article h3{margin:0 0 4px;font-size:14px}.guide article p{margin:0;line-height:1.6;font-size:13px}footer{color:var(--muted);font-size:12px;line-height:1.6;padding:18px 0}
+@media(max-width:850px){.grid,.guide{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}header{align-items:flex-start}.tag{white-space:normal}.shell{padding:15px}}
+@media(max-width:480px){header{display:block} .tag{display:inline-block;margin-top:12px}.card,.panel{padding:12px}.bar-row{grid-template-columns:112px 1fr 55px;font-size:11px}.kpi-value{font-size:25px}}
+</style>
+</head>
+<body>
+<main class="shell">
+<header><div><div class="brand">People operations · analytical case study</div><h1>Workforce movement &amp; retention</h1><p>Monthly hiring, exits and headcount — find where to investigate workforce changes.</p></div><div class="tag">Synthetic demonstration<br>Jan 2024 – Dec 2025</div></header>
+<section class="filters" aria-label="Dashboard filters">
+<label>Reporting month <select id="month" aria-label="Reporting month"></select></label>
+<label>Department <select id="dept" aria-label="Department"></select></label>
+</section>
+<section class="cards" aria-live="polite"><div class="card"><div class="kpi-label">Closing headcount</div><div class="kpi-value" id="hc"></div><div class="kpi-note" id="hc-note"></div></div>
+<div class="card"><div class="kpi-label">Hires · selected month</div><div class="kpi-value" id="hires"></div><div class="kpi-note" id="hire-note"></div></div>
+<div class="card"><div class="kpi-label">Exits · selected month</div><div class="kpi-value" id="exits"></div><div class="kpi-note" id="exit-note"></div></div>
+<div class="card"><div class="kpi-label">Rolling 12-month exit rate</div><div class="kpi-value" id="annual"></div><div class="kpi-note" id="annual-note"></div></div></section>
+<section class="grid">
+<div class="panel"><h2>Monthly headcount movement</h2><p id="trend-period"></p><div class="chart" id="trend" role="img" aria-label="Closing headcount trend"></div></div>
+<div class="panel"><h2>Hires vs. exits</h2><p>Monthly flows over the same reporting window.</p><div class="chart" id="flow" role="img" aria-label="Monthly hires and exits chart"></div><div class="legend"><span><i class="dot hires"></i>Hires</span><span><i class="dot exits"></i>Exits</span></div></div>
+<div class="panel"><h2>Exit reasons</h2><p id="reason-period"></p><div class="bars" id="reasons"></div></div>
+<div class="panel"><h2>Voluntary and early-tenure exits</h2><p id="mix-period"></p><div class="bars" id="mix"></div><p>Early tenure is less than 365 days at exit; categories can overlap.</p></div>
+<div class="panel full"><h2>Department comparison</h2><p>All departments shown for the selected month. Rates are rolling 12 months, not annualized monthly percentages.</p><div class="table-wrap"><table><thead><tr><th>Department</th><th>Opening</th><th>Hires</th><th>Exits</th><th>Closing</th><th>Monthly rate</th><th>12-month rate</th></tr></thead><tbody id="comparison"></tbody></table></div></div>
+</section>
+<section class="guide" aria-live="polite">
+<article><h3>What to investigate</h3><p id="insight"></p></article>
+<article><h3>Interpretation</h3><p>All employees and exit reasons are simulated. Rates use mean monthly opening and closing headcount; short rolling windows are suppressed. These patterns are starting points, not evidence of causal effects or individual employee risk.</p></article>
+</section>
+<footer>Definitions: closing headcount = people employed at month-end; a termination removes the person on the recorded termination date. Rolling exit rate = trailing 12-month exits ÷ average monthly headcount over that period. Rates are descriptive, not forecasts. No real employee or employer data is used.</footer>
+</main>
+<script id="data" type="application/json">__WORKFORCE_JSON__</script>
+<script>
+"use strict";
+const {metrics,reasons}=JSON.parse(document.getElementById("data").textContent);
+const $=id=>document.getElementById(id);
+const months=[...new Set(metrics.map(r=>r.month_start))].sort();
+const departments=[...new Set(metrics.map(r=>r.department))].sort();
+const all="All departments";
+const fmtMonth=d=>new Date(d+"T00:00:00").toLocaleDateString("en",{month:"short",year:"numeric"});
+const pct=v=>v==null?"—":v.toFixed(1)+"%";
+const num=v=>v==null?"—":v.toLocaleString("en");
+const signed=v=>(v>0?"+":"")+num(v);
+const set=(id,t)=>$(id).textContent=t;
+function addOptions(id,items,label=x=>x) {
+  for(const item of items){const opt=document.createElement("option");opt.value=item;opt.textContent=label(item);$(id).append(opt);}
+}
+function gridLines(max,min,top,bottom,left,right,count=4){
+  let out="";
+  for(let i=0;i<=count;i++){
+    const y=bottom-(bottom-top)*i/count;
+    const value=Math.round(min+(max-min)*i/count);
+    out+='<line x1="'+left+'" y1="'+y+'" x2="'+right+'" y2="'+y+'" stroke="#dce5e9" stroke-dasharray="3 4"/><text x="'+(left-7)+'" y="'+(y+4)+'" text-anchor="end">'+num(value)+'</text>';
+  }
+  return out;
+}
+function lineChart(history){
+  const max=Math.max(...history.map(r=>r.closing_hc))*1.08;
+  const min=0,L=52,R=510,T=15,B=207;
+  const x=i=>L+(R-L)*i/Math.max(1,history.length-1);
+  const y=v=>B-(B-T)*(v-min)/(max-min||1);
+  const points=history.map((r,i)=>x(i)+","+y(r.closing_hc));
+  let out='<svg viewBox="0 0 530 244" aria-hidden="true">'+gridLines(max,min,T,B,L,R);
+  out+='<path fill="#e3f1f1" d="M'+x(0)+','+B+' L'+points.join(' L')+' L'+x(history.length-1)+','+B+' Z"/>';
+  out+='<polyline fill="none" stroke="#096b72" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" points="'+points.join(" ")+'"/>';
+  const labelEvery=Math.max(1,Math.ceil((history.length-1)/4));
+  for(let i=0;i<history.length;i++){
+    out+='<circle cx="'+x(i)+'" cy="'+y(history[i].closing_hc)+'" r="4" fill="#096b72"><title>'+fmtMonth(history[i].month_start)+': '+num(history[i].closing_hc)+'</title></circle>';
+    if(i===history.length-1||(i%labelEvery===0&&history.length-1-i>=Math.max(1,Math.ceil(labelEvery/2))))out+='<text x="'+x(i)+'" y="229" text-anchor="'+(i===0?"start":i===history.length-1?"end":"middle")+'">'+fmtMonth(history[i].month_start)+'</text>';
+  }
+  return out+"</svg>";
+}
+function flowChart(history){
+  const max=Math.max(1,...history.flatMap(r=>[r.hires,r.exits]))*1.12;
+  const L=42,R=510,T=15,B=207,step=(R-L)/history.length,bar=Math.max(2,step*.33),y=v=>B-(B-T)*v/max;
+  let out='<svg viewBox="0 0 530 244" aria-hidden="true">'+gridLines(max,0,T,B,L,R);
+  history.forEach((r,i)=>{
+    const x=L+step*i+step*.5;
+    [[r.hires,"#096b72",-bar],[r.exits,"#b84545",1]].forEach(([v,color,offset])=>{
+      out+='<rect x="'+(x+offset)+'" y="'+y(v)+'" width="'+bar+'" height="'+(B-y(v))+'" rx="2" fill="'+color+'"><title>'+fmtMonth(r.month_start)+': '+v+(offset<0?" hires":" exits")+'</title></rect>';
+    });
+    if(i===history.length-1||(i%Math.max(1,Math.ceil((history.length-1)/4))===0&&history.length-1-i>=Math.max(1,Math.ceil((history.length-1)/8))))out+='<text x="'+x+'" y="229" text-anchor="middle">'+fmtMonth(r.month_start)+'</text>';
+  });return out+"</svg>";
+}
+function barRows(rows,display=v=>num(v),scale=null){
+  const max=scale||Math.max(1,...rows.map(r=>r[1]));
+  if(!rows.length)return '<p>No exits recorded in this window.</p>';
+  return rows.map(([label,value])=>'<div class="bar-row"><span>'+label+'</span><div class="track"><div class="fill" style="width:'+100*value/max+'%"></div></div><span class="bar-value">'+display(value)+'</span></div>').join("");
+}
+function render(){
+  const chosen=$("month").value,dept=$("dept").value;
+  const idx=months.indexOf(chosen);
+  const windowStart=months[Math.max(0,idx-11)];
+  const series=metrics.filter(r=>r.department===dept&&r.month_start>=windowStart&&r.month_start<=chosen);
+  const cur=series.at(-1);
+  set("hc",num(cur.closing_hc));set("hc-note",signed(cur.closing_hc-cur.opening_hc)+" since prior month");
+  set("hires",num(cur.hires));set("hire-note","Opening headcount: "+num(cur.opening_hc));
+  set("exits",num(cur.exits));set("exit-note",num(cur.voluntary_exits)+" voluntary · "+pct(cur.monthly_exit_pct)+" exit rate");
+  set("annual",pct(cur.trailing_12m_exit_pct));set("annual-note",cur.trailing_12m_exits==null?"12 full months required":num(cur.trailing_12m_exits)+" exits in rolling period");
+  const span=fmtMonth(windowStart)+" – "+fmtMonth(chosen);
+  set("trend-period",span+" · closing headcount (zero baseline)");
+  $("trend").innerHTML=lineChart(series);$("flow").innerHTML=flowChart(series);
+  set("reason-period",span+" · number of exits");set("mix-period",span+" · share of all exits");
+  const counts={};
+  reasons.filter(r=>(dept===all||r.department===dept)&&r.month_start>=windowStart&&r.month_start<=chosen).forEach(r=>counts[r.exit_reason]=(counts[r.exit_reason]||0)+r.exits);
+  $("reasons").innerHTML=barRows(Object.entries(counts).sort((a,b)=>b[1]-a[1]));
+  const total=series.reduce((s,r)=>s+r.exits,0);
+  const vol=series.reduce((s,r)=>s+r.voluntary_exits,0);
+  const early=series.reduce((s,r)=>s+r.exits_under_year,0);
+  $("mix").innerHTML=total?barRows([["Voluntary",100*vol/total],["Under 1 year",100*early/total]],v=>pct(v),100):"<p>No exits recorded.</p>";
+  const comparison=metrics.filter(r=>r.month_start===chosen);
+  $("comparison").innerHTML=comparison.map(r=>'<tr class="'+(r.department===dept?"focused":"")+'"><td>'+r.department+'</td><td>'+num(r.opening_hc)+'</td><td>'+num(r.hires)+'</td><td>'+num(r.exits)+'</td><td>'+num(r.closing_hc)+'</td><td>'+pct(r.monthly_exit_pct)+'</td><td>'+pct(r.trailing_12m_exit_pct)+'</td></tr>').join("");
+  const sorted=comparison.filter(r=>r.department!==all&&r.trailing_12m_exit_pct!=null).sort((a,b)=>b.trailing_12m_exit_pct-a.trailing_12m_exit_pct);
+  if(sorted.length){
+    const highest=sorted[0], company=comparison.find(r=>r.department===all);
+    set("insight",highest.department+" has the highest simulated rolling exit rate ("+pct(highest.trailing_12m_exit_pct)+", vs "+pct(company.trailing_12m_exit_pct)+" company-wide). Review tenure mix and voluntary reasons with the team before recommending changes.");
+  }else set("insight","Select December 2024 or later for a full twelve-month comparison. Earlier periods are intentionally shown without annual rates.");
+}
+addOptions("month",months,fmtMonth);addOptions("dept",departments);
+$("month").value=months.at(-1);$("dept").value=all;
+$("month").addEventListener("change",render);$("dept").addEventListener("change",render);render();
+</script>
+</body>
+</html>
