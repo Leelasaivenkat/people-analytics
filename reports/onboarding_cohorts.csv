@@ -1,0 +1,145 @@
+month_start,department,eligible_hires,early_exits,exit_90d_pct
+2024-01-01,All departments,0,0,
+2024-01-01,Customer Operations,0,0,
+2024-01-01,Engineering,0,0,
+2024-01-01,Finance,0,0,
+2024-01-01,People,0,0,
+2024-01-01,Sales,0,0,
+2024-02-01,All departments,0,0,
+2024-02-01,Customer Operations,0,0,
+2024-02-01,Engineering,0,0,
+2024-02-01,Finance,0,0,
+2024-02-01,People,0,0,
+2024-02-01,Sales,0,0,
+2024-03-01,All departments,1,0,0.0
+2024-03-01,Customer Operations,1,0,0.0
+2024-03-01,Engineering,0,0,
+2024-03-01,Finance,0,0,
+2024-03-01,People,0,0,
+2024-03-01,Sales,0,0,
+2024-04-01,All departments,23,1,4.35
+2024-04-01,Customer Operations,9,1,11.11
+2024-04-01,Engineering,5,0,0.0
+2024-04-01,Finance,4,0,0.0
+2024-04-01,People,1,0,0.0
+2024-04-01,Sales,4,0,0.0
+2024-05-01,All departments,46,3,6.52
+2024-05-01,Customer Operations,16,2,12.5
+2024-05-01,Engineering,11,0,0.0
+2024-05-01,Finance,6,0,0.0
+2024-05-01,People,4,0,0.0
+2024-05-01,Sales,9,1,11.11
+2024-06-01,All departments,68,5,7.35
+2024-06-01,Customer Operations,23,4,17.39
+2024-06-01,Engineering,16,0,0.0
+2024-06-01,Finance,8,0,0.0
+2024-06-01,People,6,0,0.0
+2024-06-01,Sales,15,1,6.67
+2024-07-01,All departments,87,7,8.05
+2024-07-01,Customer Operations,30,5,16.67
+2024-07-01,Engineering,21,1,4.76
+2024-07-01,Finance,10,0,0.0
+2024-07-01,People,7,0,0.0
+2024-07-01,Sales,19,1,5.26
+2024-08-01,All departments,108,7,6.48
+2024-08-01,Customer Operations,35,5,14.29
+2024-08-01,Engineering,28,1,3.57
+2024-08-01,Finance,13,0,0.0
+2024-08-01,People,8,0,0.0
+2024-08-01,Sales,24,1,4.17
+2024-09-01,All departments,125,7,5.6
+2024-09-01,Customer Operations,40,5,12.5
+2024-09-01,Engineering,32,1,3.13
+2024-09-01,Finance,18,0,0.0
+2024-09-01,People,8,0,0.0
+2024-09-01,Sales,27,1,3.7
+2024-10-01,All departments,146,10,6.85
+2024-10-01,Customer Operations,45,5,11.11
+2024-10-01,Engineering,36,2,5.56
+2024-10-01,Finance,20,0,0.0
+2024-10-01,People,11,1,9.09
+2024-10-01,Sales,34,2,5.88
+2024-11-01,All departments,161,11,6.83
+2024-11-01,Customer Operations,52,5,9.62
+2024-11-01,Engineering,39,2,5.13
+2024-11-01,Finance,20,0,0.0
+2024-11-01,People,13,1,7.69
+2024-11-01,Sales,37,3,8.11
+2024-12-01,All departments,187,12,6.42
+2024-12-01,Customer Operations,60,5,8.33
+2024-12-01,Engineering,44,2,4.55
+2024-12-01,Finance,24,1,4.17
+2024-12-01,People,16,1,6.25
+2024-12-01,Sales,43,3,6.98
+2025-01-01,All departments,185,11,5.95
+2025-01-01,Customer Operations,61,4,6.56
+2025-01-01,Engineering,44,2,4.55
+2025-01-01,Finance,20,1,5.0
+2025-01-01,People,17,1,5.88
+2025-01-01,Sales,43,3,6.98
+2025-02-01,All departments,175,10,5.71
+2025-02-01,Customer Operations,60,4,6.67
+2025-02-01,Engineering,41,2,4.88
+2025-02-01,Finance,19,1,5.26
+2025-02-01,People,14,1,7.14
+2025-02-01,Sales,41,2,4.88
+2025-03-01,All departments,173,10,5.78
+2025-03-01,Customer Operations,59,4,6.78
+2025-03-01,Engineering,39,2,5.13
+2025-03-01,Finance,20,1,5.0
+2025-03-01,People,15,1,6.67
+2025-03-01,Sales,40,2,5.0
+2025-04-01,All departments,166,10,6.02
+2025-04-01,Customer Operations,54,4,7.41
+2025-04-01,Engineering,39,1,2.56
+2025-04-01,Finance,18,1,5.56
+2025-04-01,People,16,1,6.25
+2025-04-01,Sales,39,3,7.69
+2025-05-01,All departments,171,12,7.02
+2025-05-01,Customer Operations,58,6,10.34
+2025-05-01,Engineering,38,1,2.63
+2025-05-01,Finance,18,1,5.56
+2025-05-01,People,15,1,6.67
+2025-05-01,Sales,42,3,7.14
+2025-06-01,All departments,173,12,6.94
+2025-06-01,Customer Operations,61,6,9.84
+2025-06-01,Engineering,38,1,2.63
+2025-06-01,Finance,15,1,6.67
+2025-06-01,People,15,1,6.67
+2025-06-01,Sales,44,3,6.82
+2025-07-01,All departments,176,13,7.39
+2025-07-01,Customer Operations,63,7,11.11
+2025-07-01,Engineering,39,0,0.0
+2025-07-01,Finance,15,1,6.67
+2025-07-01,People,13,0,0.0
+2025-07-01,Sales,46,5,10.87
+2025-08-01,All departments,179,12,6.7
+2025-08-01,Customer Operations,65,7,10.77
+2025-08-01,Engineering,41,0,0.0
+2025-08-01,Finance,16,1,6.25
+2025-08-01,People,11,0,0.0
+2025-08-01,Sales,46,4,8.7
+2025-09-01,All departments,172,15,8.72
+2025-09-01,Customer Operations,62,9,14.52
+2025-09-01,Engineering,41,0,0.0
+2025-09-01,Finance,15,0,0.0
+2025-09-01,People,8,0,0.0
+2025-09-01,Sales,46,6,13.04
+2025-10-01,All departments,175,17,9.71
+2025-10-01,Customer Operations,63,10,15.87
+2025-10-01,Engineering,43,1,2.33
+2025-10-01,Finance,16,0,0.0
+2025-10-01,People,8,0,0.0
+2025-10-01,Sales,45,6,13.33
+2025-11-01,All departments,180,18,10.0
+2025-11-01,Customer Operations,61,11,18.03
+2025-11-01,Engineering,47,1,2.13
+2025-11-01,Finance,16,0,0.0
+2025-11-01,People,7,0,0.0
+2025-11-01,Sales,49,6,12.24
+2025-12-01,All departments,179,19,10.61
+2025-12-01,Customer Operations,62,10,16.13
+2025-12-01,Engineering,47,3,6.38
+2025-12-01,Finance,17,0,0.0
+2025-12-01,People,4,0,0.0
+2025-12-01,Sales,49,6,12.24
