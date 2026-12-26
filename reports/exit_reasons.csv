@@ -1,0 +1,234 @@
+month_start,department,exit_type,exit_reason,exits
+2024-01-01,Customer Operations,Involuntary,Performance,1
+2024-01-01,Customer Operations,Voluntary,Compensation,1
+2024-01-01,Customer Operations,Voluntary,Personal,1
+2024-01-01,Customer Operations,Voluntary,Work-life balance,1
+2024-01-01,Engineering,Involuntary,Business restructuring,1
+2024-01-01,Finance,Voluntary,Career move,2
+2024-01-01,Sales,Voluntary,Career move,1
+2024-01-01,Sales,Voluntary,Compensation,1
+2024-01-01,Sales,Voluntary,Personal,1
+2024-01-01,Sales,Voluntary,Work-life balance,1
+2024-02-01,Customer Operations,Involuntary,Performance,2
+2024-02-01,Customer Operations,Voluntary,Career move,1
+2024-02-01,Customer Operations,Voluntary,Compensation,2
+2024-02-01,Customer Operations,Voluntary,Personal,1
+2024-02-01,Engineering,Involuntary,Performance,1
+2024-02-01,Sales,Involuntary,Business restructuring,1
+2024-02-01,Sales,Voluntary,Career move,1
+2024-02-01,Sales,Voluntary,Personal,1
+2024-03-01,Customer Operations,Involuntary,Business restructuring,1
+2024-03-01,Customer Operations,Voluntary,Career move,1
+2024-03-01,Customer Operations,Voluntary,Compensation,1
+2024-03-01,Customer Operations,Voluntary,Work-life balance,1
+2024-03-01,Engineering,Involuntary,Business restructuring,1
+2024-03-01,Finance,Involuntary,Business restructuring,1
+2024-03-01,Finance,Voluntary,Personal,1
+2024-03-01,Finance,Voluntary,Work-life balance,1
+2024-03-01,Sales,Voluntary,Career move,1
+2024-03-01,Sales,Voluntary,Compensation,2
+2024-03-01,Sales,Voluntary,Personal,2
+2024-04-01,Customer Operations,Involuntary,Business restructuring,1
+2024-04-01,Customer Operations,Involuntary,Performance,1
+2024-04-01,Customer Operations,Voluntary,Compensation,1
+2024-04-01,Customer Operations,Voluntary,Personal,1
+2024-04-01,Customer Operations,Voluntary,Work-life balance,2
+2024-04-01,Engineering,Voluntary,Career move,3
+2024-04-01,People,Voluntary,Compensation,1
+2024-04-01,People,Voluntary,Personal,1
+2024-04-01,Sales,Voluntary,Personal,4
+2024-05-01,Customer Operations,Involuntary,Business restructuring,1
+2024-05-01,Customer Operations,Voluntary,Personal,1
+2024-05-01,Customer Operations,Voluntary,Work-life balance,2
+2024-05-01,Engineering,Voluntary,Career move,1
+2024-05-01,Engineering,Voluntary,Compensation,2
+2024-05-01,Engineering,Voluntary,Personal,1
+2024-05-01,Sales,Involuntary,Business restructuring,1
+2024-05-01,Sales,Involuntary,Performance,1
+2024-06-01,Customer Operations,Voluntary,Career move,2
+2024-06-01,Customer Operations,Voluntary,Compensation,3
+2024-06-01,Customer Operations,Voluntary,Personal,1
+2024-06-01,Engineering,Voluntary,Career move,1
+2024-06-01,Engineering,Voluntary,Work-life balance,1
+2024-06-01,Sales,Involuntary,Business restructuring,1
+2024-06-01,Sales,Voluntary,Career move,1
+2024-06-01,Sales,Voluntary,Personal,2
+2024-07-01,Customer Operations,Involuntary,Business restructuring,1
+2024-07-01,Customer Operations,Voluntary,Career move,1
+2024-07-01,Customer Operations,Voluntary,Compensation,1
+2024-07-01,Customer Operations,Voluntary,Personal,1
+2024-07-01,Customer Operations,Voluntary,Work-life balance,2
+2024-07-01,Sales,Voluntary,Personal,2
+2024-08-01,Customer Operations,Voluntary,Career move,1
+2024-08-01,Customer Operations,Voluntary,Personal,1
+2024-08-01,Customer Operations,Voluntary,Work-life balance,1
+2024-08-01,Engineering,Voluntary,Career move,1
+2024-08-01,Engineering,Voluntary,Personal,2
+2024-08-01,Engineering,Voluntary,Work-life balance,1
+2024-08-01,Finance,Voluntary,Career move,1
+2024-08-01,Sales,Voluntary,Career move,1
+2024-08-01,Sales,Voluntary,Work-life balance,1
+2024-09-01,Customer Operations,Voluntary,Career move,1
+2024-09-01,Customer Operations,Voluntary,Compensation,3
+2024-09-01,Customer Operations,Voluntary,Work-life balance,2
+2024-09-01,Engineering,Involuntary,Performance,1
+2024-09-01,Engineering,Voluntary,Career move,1
+2024-09-01,Engineering,Voluntary,Personal,1
+2024-09-01,Engineering,Voluntary,Work-life balance,2
+2024-09-01,People,Voluntary,Compensation,2
+2024-09-01,Sales,Involuntary,Performance,1
+2024-09-01,Sales,Voluntary,Compensation,1
+2024-09-01,Sales,Voluntary,Work-life balance,1
+2024-10-01,Customer Operations,Voluntary,Career move,2
+2024-10-01,Customer Operations,Voluntary,Compensation,2
+2024-10-01,Customer Operations,Voluntary,Personal,1
+2024-10-01,Engineering,Voluntary,Career move,1
+2024-10-01,Engineering,Voluntary,Personal,1
+2024-10-01,Engineering,Voluntary,Work-life balance,1
+2024-10-01,Sales,Involuntary,Performance,1
+2024-10-01,Sales,Voluntary,Career move,1
+2024-10-01,Sales,Voluntary,Compensation,2
+2024-10-01,Sales,Voluntary,Personal,1
+2024-10-01,Sales,Voluntary,Work-life balance,1
+2024-11-01,Customer Operations,Involuntary,Business restructuring,2
+2024-11-01,Customer Operations,Involuntary,Performance,1
+2024-11-01,Customer Operations,Voluntary,Career move,2
+2024-11-01,Customer Operations,Voluntary,Compensation,2
+2024-11-01,Customer Operations,Voluntary,Work-life balance,1
+2024-11-01,Engineering,Voluntary,Career move,1
+2024-11-01,Engineering,Voluntary,Personal,1
+2024-11-01,Finance,Voluntary,Career move,1
+2024-11-01,Sales,Voluntary,Compensation,1
+2024-11-01,Sales,Voluntary,Personal,1
+2024-12-01,Customer Operations,Voluntary,Career move,2
+2024-12-01,Customer Operations,Voluntary,Compensation,1
+2024-12-01,Customer Operations,Voluntary,Work-life balance,2
+2024-12-01,Engineering,Involuntary,Business restructuring,1
+2024-12-01,Engineering,Voluntary,Work-life balance,1
+2024-12-01,Finance,Voluntary,Career move,1
+2024-12-01,Finance,Voluntary,Compensation,2
+2024-12-01,Sales,Voluntary,Career move,1
+2024-12-01,Sales,Voluntary,Compensation,1
+2024-12-01,Sales,Voluntary,Work-life balance,1
+2025-01-01,Customer Operations,Involuntary,Business restructuring,3
+2025-01-01,Customer Operations,Voluntary,Career move,1
+2025-01-01,Customer Operations,Voluntary,Compensation,1
+2025-01-01,Customer Operations,Voluntary,Personal,2
+2025-01-01,Customer Operations,Voluntary,Work-life balance,2
+2025-01-01,Finance,Voluntary,Personal,1
+2025-01-01,People,Voluntary,Work-life balance,1
+2025-01-01,Sales,Voluntary,Compensation,1
+2025-01-01,Sales,Voluntary,Work-life balance,1
+2025-02-01,Customer Operations,Involuntary,Business restructuring,1
+2025-02-01,Customer Operations,Voluntary,Career move,1
+2025-02-01,Customer Operations,Voluntary,Compensation,3
+2025-02-01,Customer Operations,Voluntary,Personal,2
+2025-02-01,Sales,Voluntary,Career move,1
+2025-02-01,Sales,Voluntary,Work-life balance,2
+2025-03-01,Customer Operations,Involuntary,Business restructuring,3
+2025-03-01,Customer Operations,Involuntary,Performance,3
+2025-03-01,Customer Operations,Voluntary,Career move,1
+2025-03-01,Customer Operations,Voluntary,Compensation,4
+2025-03-01,Customer Operations,Voluntary,Personal,2
+2025-03-01,Engineering,Involuntary,Business restructuring,1
+2025-03-01,Engineering,Voluntary,Personal,2
+2025-03-01,Finance,Involuntary,Business restructuring,1
+2025-03-01,Sales,Voluntary,Work-life balance,2
+2025-04-01,Customer Operations,Involuntary,Business restructuring,1
+2025-04-01,Customer Operations,Voluntary,Work-life balance,1
+2025-04-01,Engineering,Voluntary,Compensation,2
+2025-04-01,Engineering,Voluntary,Personal,1
+2025-04-01,Sales,Voluntary,Career move,2
+2025-04-01,Sales,Voluntary,Compensation,1
+2025-05-01,Customer Operations,Voluntary,Career move,3
+2025-05-01,Customer Operations,Voluntary,Compensation,2
+2025-05-01,Customer Operations,Voluntary,Personal,1
+2025-05-01,Engineering,Voluntary,Compensation,1
+2025-05-01,Engineering,Voluntary,Personal,1
+2025-05-01,Engineering,Voluntary,Work-life balance,2
+2025-05-01,Sales,Involuntary,Business restructuring,1
+2025-05-01,Sales,Involuntary,Performance,1
+2025-05-01,Sales,Voluntary,Career move,1
+2025-05-01,Sales,Voluntary,Compensation,1
+2025-05-01,Sales,Voluntary,Personal,1
+2025-06-01,Customer Operations,Involuntary,Performance,1
+2025-06-01,Customer Operations,Voluntary,Career move,1
+2025-06-01,Customer Operations,Voluntary,Personal,3
+2025-06-01,Customer Operations,Voluntary,Work-life balance,3
+2025-06-01,Engineering,Voluntary,Compensation,2
+2025-06-01,Finance,Involuntary,Performance,1
+2025-06-01,Sales,Involuntary,Business restructuring,1
+2025-06-01,Sales,Voluntary,Career move,1
+2025-06-01,Sales,Voluntary,Compensation,3
+2025-06-01,Sales,Voluntary,Work-life balance,1
+2025-07-01,Customer Operations,Voluntary,Career move,2
+2025-07-01,Customer Operations,Voluntary,Compensation,3
+2025-07-01,Customer Operations,Voluntary,Personal,1
+2025-07-01,Customer Operations,Voluntary,Work-life balance,3
+2025-07-01,Engineering,Voluntary,Compensation,2
+2025-07-01,Finance,Involuntary,Performance,1
+2025-07-01,Finance,Voluntary,Compensation,1
+2025-07-01,Sales,Involuntary,Business restructuring,1
+2025-07-01,Sales,Voluntary,Career move,2
+2025-07-01,Sales,Voluntary,Personal,2
+2025-08-01,Customer Operations,Involuntary,Performance,1
+2025-08-01,Customer Operations,Voluntary,Career move,3
+2025-08-01,Customer Operations,Voluntary,Compensation,2
+2025-08-01,Customer Operations,Voluntary,Work-life balance,2
+2025-08-01,Engineering,Involuntary,Performance,1
+2025-08-01,Finance,Involuntary,Performance,1
+2025-08-01,People,Voluntary,Personal,1
+2025-08-01,People,Voluntary,Work-life balance,1
+2025-08-01,Sales,Involuntary,Business restructuring,1
+2025-08-01,Sales,Voluntary,Career move,1
+2025-08-01,Sales,Voluntary,Compensation,2
+2025-08-01,Sales,Voluntary,Personal,1
+2025-09-01,Customer Operations,Involuntary,Business restructuring,1
+2025-09-01,Customer Operations,Involuntary,Performance,1
+2025-09-01,Customer Operations,Voluntary,Compensation,3
+2025-09-01,Customer Operations,Voluntary,Personal,1
+2025-09-01,Customer Operations,Voluntary,Work-life balance,2
+2025-09-01,Engineering,Voluntary,Compensation,2
+2025-09-01,Engineering,Voluntary,Personal,1
+2025-09-01,Finance,Involuntary,Performance,1
+2025-09-01,Sales,Voluntary,Compensation,1
+2025-09-01,Sales,Voluntary,Personal,1
+2025-10-01,Customer Operations,Involuntary,Business restructuring,2
+2025-10-01,Customer Operations,Voluntary,Career move,3
+2025-10-01,Customer Operations,Voluntary,Compensation,3
+2025-10-01,Customer Operations,Voluntary,Personal,1
+2025-10-01,Customer Operations,Voluntary,Work-life balance,2
+2025-10-01,Engineering,Voluntary,Compensation,2
+2025-10-01,Engineering,Voluntary,Personal,1
+2025-10-01,Sales,Involuntary,Performance,1
+2025-10-01,Sales,Voluntary,Career move,1
+2025-10-01,Sales,Voluntary,Compensation,1
+2025-10-01,Sales,Voluntary,Personal,1
+2025-10-01,Sales,Voluntary,Work-life balance,1
+2025-11-01,Customer Operations,Voluntary,Career move,3
+2025-11-01,Customer Operations,Voluntary,Compensation,1
+2025-11-01,Customer Operations,Voluntary,Personal,1
+2025-11-01,Customer Operations,Voluntary,Work-life balance,4
+2025-11-01,Engineering,Involuntary,Business restructuring,1
+2025-11-01,Engineering,Voluntary,Compensation,1
+2025-11-01,Engineering,Voluntary,Personal,1
+2025-11-01,Engineering,Voluntary,Work-life balance,2
+2025-11-01,Finance,Involuntary,Performance,1
+2025-11-01,People,Involuntary,Performance,1
+2025-11-01,People,Voluntary,Compensation,1
+2025-11-01,Sales,Involuntary,Performance,1
+2025-11-01,Sales,Voluntary,Career move,1
+2025-11-01,Sales,Voluntary,Personal,1
+2025-11-01,Sales,Voluntary,Work-life balance,2
+2025-12-01,Customer Operations,Involuntary,Performance,1
+2025-12-01,Customer Operations,Voluntary,Career move,2
+2025-12-01,Customer Operations,Voluntary,Compensation,1
+2025-12-01,Customer Operations,Voluntary,Personal,1
+2025-12-01,Customer Operations,Voluntary,Work-life balance,3
+2025-12-01,Engineering,Voluntary,Career move,1
+2025-12-01,Engineering,Voluntary,Compensation,2
+2025-12-01,Engineering,Voluntary,Work-life balance,1
+2025-12-01,Finance,Voluntary,Personal,1
+2025-12-01,People,Involuntary,Business restructuring,1
+2025-12-01,Sales,Involuntary,Business restructuring,2
+2025-12-01,Sales,Voluntary,Work-life balance,1
