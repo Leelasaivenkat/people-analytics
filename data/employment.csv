@@ -1,0 +1,1109 @@
+employee_id,department,site,job_level,hire_date,termination_date,exit_type,exit_reason
+E00001,Customer Operations,Hyderabad,Specialist,2023-08-02,,,
+E00002,Customer Operations,Hyderabad,Specialist,2021-05-16,,,
+E00003,Customer Operations,Pune,Specialist,2023-10-17,,,
+E00004,Customer Operations,Bengaluru,Associate,2023-04-24,,,
+E00005,Customer Operations,Hyderabad,Specialist,2021-03-23,,,
+E00006,Customer Operations,Hyderabad,Specialist,2023-02-23,2024-11-06,Voluntary,Career move
+E00007,Customer Operations,Bengaluru,Associate,2023-01-21,2025-02-01,Voluntary,Personal
+E00008,Customer Operations,Pune,Associate,2021-07-23,2025-01-17,Voluntary,Work-life balance
+E00009,Customer Operations,Bengaluru,Associate,2020-11-22,2025-03-28,Involuntary,Business restructuring
+E00010,Customer Operations,Hyderabad,Specialist,2020-11-14,2024-09-04,Voluntary,Career move
+E00011,Customer Operations,Hyderabad,Associate,2020-07-28,,,
+E00012,Customer Operations,Bengaluru,Lead,2021-12-05,,,
+E00013,Customer Operations,Bengaluru,Manager,2022-07-29,2024-11-17,Voluntary,Career move
+E00014,Customer Operations,Hyderabad,Associate,2022-02-14,2024-07-25,Voluntary,Personal
+E00015,Customer Operations,Bengaluru,Lead,2023-07-11,2025-11-26,Voluntary,Work-life balance
+E00016,Customer Operations,Hyderabad,Associate,2023-03-28,2024-02-08,Voluntary,Compensation
+E00017,Customer Operations,Hyderabad,Associate,2023-09-16,,,
+E00018,Customer Operations,Remote,Lead,2020-06-12,2024-11-17,Voluntary,Compensation
+E00019,Customer Operations,Hyderabad,Specialist,2022-02-17,,,
+E00020,Customer Operations,Hyderabad,Associate,2022-01-17,,,
+E00021,Customer Operations,Hyderabad,Manager,2023-10-04,2024-07-06,Voluntary,Work-life balance
+E00022,Customer Operations,Hyderabad,Specialist,2023-08-20,,,
+E00023,Customer Operations,Pune,Associate,2022-12-29,2024-10-05,Voluntary,Career move
+E00024,Customer Operations,Hyderabad,Manager,2022-02-16,2025-02-08,Voluntary,Career move
+E00025,Customer Operations,Bengaluru,Specialist,2023-11-10,2024-08-26,Voluntary,Work-life balance
+E00026,Customer Operations,Hyderabad,Associate,2020-04-24,,,
+E00027,Customer Operations,Bengaluru,Associate,2021-10-08,,,
+E00028,Customer Operations,Remote,Associate,2023-03-07,,,
+E00029,Customer Operations,Bengaluru,Lead,2023-09-04,2025-08-03,Voluntary,Compensation
+E00030,Customer Operations,Bengaluru,Associate,2023-08-09,2025-07-19,Voluntary,Work-life balance
+E00031,Customer Operations,Pune,Specialist,2021-05-20,,,
+E00032,Customer Operations,Bengaluru,Specialist,2023-04-12,2024-12-26,Voluntary,Work-life balance
+E00033,Customer Operations,Hyderabad,Manager,2022-01-11,2025-01-05,Voluntary,Compensation
+E00034,Customer Operations,Bengaluru,Specialist,2022-11-09,,,
+E00035,Customer Operations,Hyderabad,Associate,2020-08-12,2024-09-25,Voluntary,Compensation
+E00036,Customer Operations,Bengaluru,Associate,2023-10-25,2024-02-09,Voluntary,Career move
+E00037,Customer Operations,Bengaluru,Specialist,2022-02-20,2024-01-11,Voluntary,Personal
+E00038,Customer Operations,Remote,Lead,2021-05-29,2025-11-20,Voluntary,Work-life balance
+E00039,Customer Operations,Bengaluru,Associate,2020-01-24,2025-09-22,Voluntary,Work-life balance
+E00040,Customer Operations,Pune,Specialist,2023-01-04,2025-12-25,Voluntary,Personal
+E00041,Customer Operations,Hyderabad,Associate,2021-11-27,,,
+E00042,Customer Operations,Hyderabad,Specialist,2022-07-18,2025-07-04,Voluntary,Work-life balance
+E00043,Customer Operations,Remote,Specialist,2021-06-23,,,
+E00044,Customer Operations,Remote,Lead,2022-11-05,2025-09-22,Voluntary,Personal
+E00045,Customer Operations,Pune,Specialist,2021-09-03,2024-04-02,Voluntary,Compensation
+E00046,Customer Operations,Hyderabad,Specialist,2021-02-11,,,
+E00047,Customer Operations,Remote,Manager,2023-01-09,,,
+E00048,Customer Operations,Bengaluru,Specialist,2020-01-02,2025-05-29,Voluntary,Personal
+E00049,Customer Operations,Remote,Lead,2020-08-17,2025-08-03,Voluntary,Work-life balance
+E00050,Customer Operations,Hyderabad,Associate,2021-09-21,,,
+E00051,Customer Operations,Remote,Associate,2023-03-07,,,
+E00052,Customer Operations,Pune,Manager,2022-09-22,,,
+E00053,Customer Operations,Pune,Associate,2022-12-26,,,
+E00054,Customer Operations,Remote,Associate,2022-08-31,,,
+E00055,Customer Operations,Remote,Associate,2022-12-16,,,
+E00056,Customer Operations,Remote,Specialist,2021-03-09,2025-08-06,Involuntary,Performance
+E00057,Customer Operations,Hyderabad,Associate,2023-11-13,,,
+E00058,Customer Operations,Bengaluru,Associate,2023-10-07,,,
+E00059,Customer Operations,Bengaluru,Associate,2022-11-25,2025-06-26,Voluntary,Personal
+E00060,Customer Operations,Hyderabad,Specialist,2020-05-11,,,
+E00061,Customer Operations,Bengaluru,Associate,2021-04-16,2025-03-23,Involuntary,Business restructuring
+E00062,Customer Operations,Bengaluru,Associate,2023-12-20,,,
+E00063,Customer Operations,Remote,Associate,2020-03-05,,,
+E00064,Customer Operations,Hyderabad,Specialist,2021-05-02,2024-06-16,Voluntary,Career move
+E00065,Customer Operations,Hyderabad,Manager,2023-01-09,,,
+E00066,Customer Operations,Bengaluru,Associate,2023-03-15,,,
+E00067,Customer Operations,Pune,Associate,2022-08-26,,,
+E00068,Customer Operations,Bengaluru,Associate,2020-07-17,,,
+E00069,Customer Operations,Bengaluru,Specialist,2022-04-21,,,
+E00070,Customer Operations,Bengaluru,Specialist,2023-10-11,,,
+E00071,Customer Operations,Bengaluru,Associate,2020-05-04,2025-06-30,Voluntary,Work-life balance
+E00072,Customer Operations,Hyderabad,Associate,2020-08-11,2025-11-12,Voluntary,Compensation
+E00073,Customer Operations,Hyderabad,Associate,2022-07-07,2024-07-16,Voluntary,Work-life balance
+E00074,Customer Operations,Hyderabad,Manager,2022-08-05,,,
+E00075,Customer Operations,Pune,Lead,2022-06-26,2025-10-29,Voluntary,Compensation
+E00076,Customer Operations,Hyderabad,Manager,2020-07-19,2024-03-22,Involuntary,Business restructuring
+E00077,Customer Operations,Remote,Manager,2020-01-31,,,
+E00078,Customer Operations,Hyderabad,Specialist,2021-04-29,,,
+E00079,Customer Operations,Remote,Lead,2021-03-13,2024-04-17,Involuntary,Business restructuring
+E00080,Customer Operations,Bengaluru,Manager,2020-12-03,,,
+E00081,Customer Operations,Remote,Specialist,2021-06-27,2024-06-23,Voluntary,Personal
+E00082,Customer Operations,Bengaluru,Manager,2021-08-07,2025-08-16,Voluntary,Career move
+E00083,Customer Operations,Bengaluru,Specialist,2023-02-12,,,
+E00084,Customer Operations,Hyderabad,Manager,2021-01-23,,,
+E00085,Customer Operations,Pune,Associate,2023-04-01,2025-07-21,Voluntary,Compensation
+E00086,Customer Operations,Hyderabad,Specialist,2021-10-04,,,
+E00087,Customer Operations,Remote,Specialist,2022-10-26,,,
+E00088,Customer Operations,Remote,Associate,2020-04-26,,,
+E00089,Customer Operations,Hyderabad,Associate,2021-01-15,2024-02-25,Involuntary,Performance
+E00090,Customer Operations,Bengaluru,Manager,2021-04-26,,,
+E00091,Customer Operations,Hyderabad,Specialist,2023-03-12,2025-06-28,Involuntary,Performance
+E00092,Customer Operations,Hyderabad,Specialist,2023-06-22,2024-11-11,Voluntary,Work-life balance
+E00093,Customer Operations,Bengaluru,Manager,2023-03-03,2024-04-25,Voluntary,Personal
+E00094,Customer Operations,Bengaluru,Associate,2021-02-22,,,
+E00095,Customer Operations,Bengaluru,Specialist,2021-06-27,2025-03-29,Voluntary,Compensation
+E00096,Customer Operations,Bengaluru,Manager,2021-09-06,,,
+E00097,Customer Operations,Hyderabad,Specialist,2020-05-28,2024-05-22,Voluntary,Work-life balance
+E00098,Customer Operations,Remote,Associate,2023-02-27,,,
+E00099,Customer Operations,Bengaluru,Associate,2021-03-12,,,
+E00100,Customer Operations,Remote,Lead,2021-12-15,2025-07-08,Voluntary,Career move
+E00101,Customer Operations,Hyderabad,Associate,2022-01-26,2024-10-18,Voluntary,Compensation
+E00102,Customer Operations,Pune,Specialist,2023-01-17,,,
+E00103,Customer Operations,Bengaluru,Specialist,2023-09-01,2025-03-11,Involuntary,Performance
+E00104,Customer Operations,Hyderabad,Specialist,2023-02-09,2024-01-18,Involuntary,Performance
+E00105,Customer Operations,Hyderabad,Lead,2020-10-02,2025-10-30,Involuntary,Business restructuring
+E00106,Customer Operations,Hyderabad,Associate,2023-02-07,2025-05-04,Voluntary,Compensation
+E00107,Customer Operations,Pune,Associate,2021-03-07,,,
+E00108,Customer Operations,Remote,Specialist,2023-07-22,2025-09-06,Voluntary,Compensation
+E00109,Customer Operations,Remote,Lead,2021-05-29,2025-11-05,Voluntary,Career move
+E00110,Customer Operations,Bengaluru,Lead,2020-07-08,,,
+E00111,Customer Operations,Hyderabad,Specialist,2020-03-31,,,
+E00112,Customer Operations,Remote,Associate,2023-07-28,2024-06-01,Voluntary,Compensation
+E00113,Customer Operations,Bengaluru,Associate,2022-06-23,,,
+E00114,Customer Operations,Hyderabad,Manager,2020-01-20,,,
+E00115,Customer Operations,Remote,Specialist,2023-11-16,2024-02-14,Voluntary,Compensation
+E00116,Customer Operations,Bengaluru,Associate,2022-01-26,2025-01-11,Voluntary,Personal
+E00117,Customer Operations,Hyderabad,Associate,2020-09-18,,,
+E00118,Customer Operations,Remote,Associate,2020-03-22,2025-01-21,Involuntary,Business restructuring
+E00119,Customer Operations,Bengaluru,Associate,2021-05-26,,,
+E00120,Customer Operations,Remote,Associate,2023-02-20,,,
+E00121,Customer Operations,Pune,Manager,2023-06-25,2024-04-21,Voluntary,Work-life balance
+E00122,Customer Operations,Remote,Manager,2021-04-29,2025-11-29,Voluntary,Career move
+E00123,Customer Operations,Remote,Associate,2020-12-28,2025-03-19,Voluntary,Personal
+E00124,Customer Operations,Pune,Associate,2021-11-11,,,
+E00125,Customer Operations,Remote,Lead,2023-10-03,2025-10-31,Involuntary,Business restructuring
+E00126,Customer Operations,Hyderabad,Specialist,2021-06-30,,,
+E00127,Customer Operations,Remote,Lead,2022-02-22,,,
+E00128,Customer Operations,Hyderabad,Lead,2021-03-31,2024-07-23,Voluntary,Compensation
+E00129,Customer Operations,Hyderabad,Lead,2021-12-17,,,
+E00130,Customer Operations,Hyderabad,Specialist,2021-04-11,2025-05-07,Voluntary,Career move
+E00131,Customer Operations,Hyderabad,Lead,2022-03-27,2024-01-19,Voluntary,Work-life balance
+E00132,Customer Operations,Bengaluru,Specialist,2021-07-25,,,
+E00133,Customer Operations,Remote,Specialist,2023-10-23,2025-12-04,Voluntary,Work-life balance
+E00134,Customer Operations,Hyderabad,Manager,2020-02-26,,,
+E00135,Customer Operations,Bengaluru,Manager,2020-12-31,,,
+E00136,Customer Operations,Hyderabad,Associate,2020-03-19,,,
+E00137,Customer Operations,Bengaluru,Manager,2021-10-04,,,
+E00138,Customer Operations,Bengaluru,Specialist,2020-08-24,2024-02-11,Voluntary,Personal
+E00139,Customer Operations,Hyderabad,Associate,2021-06-05,,,
+E00140,Customer Operations,Remote,Specialist,2022-11-30,,,
+E00141,Customer Operations,Hyderabad,Associate,2023-10-05,2025-01-31,Involuntary,Business restructuring
+E00142,Customer Operations,Remote,Specialist,2023-09-22,,,
+E00143,Customer Operations,Pune,Specialist,2023-09-20,,,
+E00144,Customer Operations,Bengaluru,Specialist,2021-09-07,2025-10-04,Voluntary,Compensation
+E00145,Customer Operations,Bengaluru,Associate,2021-10-30,2024-09-28,Voluntary,Work-life balance
+E00146,Customer Operations,Hyderabad,Specialist,2020-09-17,2025-11-10,Voluntary,Career move
+E00147,Customer Operations,Bengaluru,Lead,2022-02-15,,,
+E00148,Customer Operations,Bengaluru,Associate,2023-06-14,,,
+E00149,Customer Operations,Hyderabad,Associate,2020-01-01,,,
+E00150,Customer Operations,Bengaluru,Associate,2023-04-02,2025-12-28,Involuntary,Performance
+E00151,Customer Operations,Bengaluru,Associate,2022-06-23,,,
+E00152,Customer Operations,Pune,Manager,2022-08-27,2024-10-20,Voluntary,Compensation
+E00153,Customer Operations,Bengaluru,Associate,2020-12-13,2025-03-05,Voluntary,Career move
+E00154,Customer Operations,Bengaluru,Associate,2023-09-21,,,
+E00155,Customer Operations,Bengaluru,Associate,2021-04-26,,,
+E00156,Customer Operations,Hyderabad,Associate,2021-02-11,2025-02-24,Voluntary,Compensation
+E00157,Customer Operations,Bengaluru,Specialist,2022-08-31,2024-09-28,Voluntary,Compensation
+E00158,Customer Operations,Bengaluru,Specialist,2022-07-21,,,
+E00159,Customer Operations,Pune,Associate,2021-02-02,,,
+E00160,Customer Operations,Hyderabad,Specialist,2022-03-29,,,
+E00161,Customer Operations,Remote,Lead,2020-01-12,2025-05-15,Voluntary,Career move
+E00162,Customer Operations,Pune,Associate,2020-08-06,,,
+E00163,Customer Operations,Bengaluru,Associate,2023-11-26,2025-01-11,Voluntary,Career move
+E00164,Customer Operations,Remote,Associate,2021-05-25,2024-11-04,Involuntary,Business restructuring
+E00165,Customer Operations,Pune,Specialist,2020-09-30,,,
+E00166,Customer Operations,Bengaluru,Manager,2023-02-18,2024-01-21,Voluntary,Compensation
+E00167,Customer Operations,Bengaluru,Specialist,2022-06-25,,,
+E00168,Customer Operations,Bengaluru,Lead,2022-10-30,,,
+E00169,Customer Operations,Remote,Specialist,2022-07-02,,,
+E00170,Customer Operations,Bengaluru,Specialist,2022-08-30,,,
+E00171,Customer Operations,Hyderabad,Specialist,2023-07-29,2024-10-19,Voluntary,Career move
+E00172,Customer Operations,Bengaluru,Associate,2022-09-19,,,
+E00173,Customer Operations,Pune,Associate,2020-06-07,2024-11-23,Involuntary,Business restructuring
+E00174,Customer Operations,Hyderabad,Specialist,2021-11-18,,,
+E00175,Customer Operations,Hyderabad,Associate,2020-10-10,,,
+E00176,Customer Operations,Pune,Associate,2020-11-08,,,
+E00177,Customer Operations,Hyderabad,Specialist,2022-04-14,,,
+E00178,Customer Operations,Hyderabad,Associate,2020-05-07,2024-04-28,Voluntary,Work-life balance
+E00179,Customer Operations,Remote,Associate,2023-04-11,2024-03-18,Voluntary,Work-life balance
+E00180,Customer Operations,Bengaluru,Associate,2023-03-25,,,
+E00181,Customer Operations,Hyderabad,Associate,2021-12-21,2024-07-28,Involuntary,Business restructuring
+E00182,Customer Operations,Bengaluru,Specialist,2022-05-08,,,
+E00183,Customer Operations,Remote,Specialist,2023-05-20,2024-05-25,Involuntary,Business restructuring
+E00184,Customer Operations,Bengaluru,Associate,2021-07-12,2024-03-01,Voluntary,Compensation
+E00185,Customer Operations,Bengaluru,Lead,2021-11-19,2024-08-26,Voluntary,Personal
+E00186,Customer Operations,Pune,Lead,2020-12-04,,,
+E00187,Customer Operations,Bengaluru,Lead,2023-06-28,,,
+E00188,Customer Operations,Bengaluru,Associate,2023-04-27,,,
+E00189,Customer Operations,Bengaluru,Lead,2023-08-09,2024-06-16,Voluntary,Career move
+E00190,Customer Operations,Hyderabad,Associate,2021-01-07,,,
+E00191,Customer Operations,Bengaluru,Associate,2021-03-09,2025-12-08,Voluntary,Career move
+E00192,Customer Operations,Hyderabad,Manager,2022-02-15,,,
+E00193,Customer Operations,Hyderabad,Associate,2022-05-13,,,
+E00194,Customer Operations,Pune,Associate,2020-02-09,2024-02-12,Involuntary,Performance
+E00195,Customer Operations,Hyderabad,Associate,2021-12-17,,,
+E00196,Engineering,Hyderabad,Associate,2023-08-27,,,
+E00197,Engineering,Hyderabad,Associate,2021-05-21,,,
+E00198,Engineering,Hyderabad,Specialist,2020-11-08,,,
+E00199,Engineering,Bengaluru,Associate,2020-08-22,,,
+E00200,Engineering,Hyderabad,Associate,2023-12-03,,,
+E00201,Engineering,Bengaluru,Specialist,2023-05-25,,,
+E00202,Engineering,Pune,Associate,2020-08-22,2024-10-12,Voluntary,Work-life balance
+E00203,Engineering,Hyderabad,Associate,2021-09-29,,,
+E00204,Engineering,Bengaluru,Lead,2021-09-30,,,
+E00205,Engineering,Bengaluru,Specialist,2022-02-07,,,
+E00206,Engineering,Bengaluru,Lead,2020-06-04,2025-09-02,Voluntary,Personal
+E00207,Engineering,Hyderabad,Specialist,2021-05-12,2025-12-02,Voluntary,Career move
+E00208,Engineering,Bengaluru,Associate,2023-11-02,,,
+E00209,Engineering,Pune,Associate,2023-03-05,,,
+E00210,Engineering,Bengaluru,Associate,2022-05-27,2024-04-06,Voluntary,Career move
+E00211,Engineering,Hyderabad,Lead,2023-08-19,,,
+E00212,Engineering,Hyderabad,Manager,2022-09-30,,,
+E00213,Engineering,Remote,Specialist,2023-07-25,2024-06-08,Voluntary,Career move
+E00214,Engineering,Bengaluru,Specialist,2020-11-09,,,
+E00215,Engineering,Hyderabad,Lead,2023-08-25,,,
+E00216,Engineering,Pune,Specialist,2023-01-07,,,
+E00217,Engineering,Hyderabad,Lead,2023-04-28,2024-09-28,Voluntary,Work-life balance
+E00218,Engineering,Hyderabad,Specialist,2020-06-26,,,
+E00219,Engineering,Bengaluru,Specialist,2022-08-09,,,
+E00220,Engineering,Hyderabad,Lead,2021-11-19,,,
+E00221,Engineering,Bengaluru,Associate,2021-01-07,,,
+E00222,Engineering,Hyderabad,Lead,2021-06-13,,,
+E00223,Engineering,Remote,Specialist,2023-12-07,2025-06-18,Voluntary,Compensation
+E00224,Engineering,Remote,Associate,2022-11-24,,,
+E00225,Engineering,Bengaluru,Specialist,2022-04-12,,,
+E00226,Engineering,Bengaluru,Specialist,2023-11-15,2025-10-27,Voluntary,Compensation
+E00227,Engineering,Pune,Associate,2022-07-06,,,
+E00228,Engineering,Bengaluru,Associate,2021-03-29,2025-04-22,Voluntary,Personal
+E00229,Engineering,Bengaluru,Specialist,2023-09-21,,,
+E00230,Engineering,Hyderabad,Manager,2022-12-23,,,
+E00231,Engineering,Hyderabad,Specialist,2023-02-01,2025-05-31,Voluntary,Personal
+E00232,Engineering,Hyderabad,Associate,2021-07-08,,,
+E00233,Engineering,Hyderabad,Specialist,2021-01-29,2025-05-07,Voluntary,Work-life balance
+E00234,Engineering,Hyderabad,Associate,2023-11-14,,,
+E00235,Engineering,Hyderabad,Specialist,2022-09-18,,,
+E00236,Engineering,Bengaluru,Manager,2022-12-10,,,
+E00237,Engineering,Hyderabad,Associate,2021-02-01,2025-03-29,Involuntary,Business restructuring
+E00238,Engineering,Hyderabad,Specialist,2021-09-11,,,
+E00239,Engineering,Hyderabad,Associate,2021-07-15,,,
+E00240,Engineering,Bengaluru,Associate,2021-08-21,,,
+E00241,Engineering,Hyderabad,Associate,2022-10-02,,,
+E00242,Engineering,Bengaluru,Associate,2021-08-05,,,
+E00243,Engineering,Remote,Associate,2021-01-12,,,
+E00244,Engineering,Hyderabad,Associate,2022-09-05,,,
+E00245,Engineering,Hyderabad,Specialist,2022-10-04,,,
+E00246,Engineering,Hyderabad,Lead,2020-04-19,,,
+E00247,Engineering,Hyderabad,Associate,2021-09-14,,,
+E00248,Engineering,Pune,Specialist,2023-02-16,,,
+E00249,Engineering,Hyderabad,Specialist,2023-06-20,,,
+E00250,Engineering,Remote,Associate,2022-07-11,,,
+E00251,Engineering,Remote,Associate,2023-04-20,2024-01-01,Involuntary,Business restructuring
+E00252,Engineering,Hyderabad,Manager,2023-06-25,,,
+E00253,Engineering,Remote,Associate,2020-07-22,,,
+E00254,Engineering,Hyderabad,Associate,2021-03-08,,,
+E00255,Engineering,Hyderabad,Associate,2021-05-06,2025-09-12,Voluntary,Compensation
+E00256,Engineering,Bengaluru,Specialist,2020-01-06,,,
+E00257,Engineering,Hyderabad,Associate,2022-08-20,,,
+E00258,Engineering,Hyderabad,Lead,2023-12-18,2024-03-03,Involuntary,Business restructuring
+E00259,Engineering,Bengaluru,Manager,2020-05-25,,,
+E00260,Engineering,Bengaluru,Lead,2023-07-04,,,
+E00261,Engineering,Bengaluru,Specialist,2021-02-09,,,
+E00262,Engineering,Hyderabad,Associate,2023-08-19,,,
+E00263,Engineering,Hyderabad,Associate,2020-10-18,2025-11-13,Involuntary,Business restructuring
+E00264,Engineering,Bengaluru,Lead,2021-09-21,,,
+E00265,Engineering,Bengaluru,Specialist,2021-08-14,,,
+E00266,Engineering,Bengaluru,Manager,2021-09-14,,,
+E00267,Engineering,Bengaluru,Associate,2022-10-21,,,
+E00268,Engineering,Hyderabad,Associate,2023-05-09,,,
+E00269,Engineering,Bengaluru,Associate,2021-10-22,2024-04-28,Voluntary,Career move
+E00270,Engineering,Remote,Lead,2021-04-13,,,
+E00271,Engineering,Bengaluru,Associate,2023-03-24,2024-02-28,Involuntary,Performance
+E00272,Engineering,Pune,Specialist,2023-10-08,2024-10-27,Voluntary,Career move
+E00273,Engineering,Bengaluru,Specialist,2020-12-24,,,
+E00274,Engineering,Hyderabad,Specialist,2021-07-23,,,
+E00275,Engineering,Pune,Manager,2023-07-24,,,
+E00276,Engineering,Hyderabad,Associate,2022-08-20,,,
+E00277,Engineering,Hyderabad,Associate,2023-10-04,,,
+E00278,Engineering,Bengaluru,Associate,2022-04-23,,,
+E00279,Engineering,Pune,Specialist,2022-03-31,,,
+E00280,Engineering,Hyderabad,Associate,2022-07-20,,,
+E00281,Engineering,Remote,Associate,2020-08-25,,,
+E00282,Engineering,Pune,Associate,2022-11-19,,,
+E00283,Engineering,Bengaluru,Associate,2023-01-16,2024-05-25,Voluntary,Personal
+E00284,Engineering,Bengaluru,Specialist,2022-11-27,,,
+E00285,Engineering,Bengaluru,Associate,2023-07-04,,,
+E00286,Engineering,Bengaluru,Manager,2021-06-30,,,
+E00287,Engineering,Remote,Specialist,2022-06-16,,,
+E00288,Engineering,Remote,Specialist,2020-02-29,,,
+E00289,Engineering,Pune,Associate,2021-05-05,,,
+E00290,Engineering,Bengaluru,Associate,2020-01-29,,,
+E00291,Engineering,Bengaluru,Associate,2020-08-20,,,
+E00292,Engineering,Bengaluru,Specialist,2020-11-11,,,
+E00293,Engineering,Pune,Associate,2022-11-08,2024-09-03,Voluntary,Personal
+E00294,Engineering,Remote,Associate,2022-09-15,2024-05-29,Voluntary,Compensation
+E00295,Engineering,Hyderabad,Associate,2023-02-02,2024-04-22,Voluntary,Career move
+E00296,Engineering,Bengaluru,Lead,2023-05-12,,,
+E00297,Engineering,Hyderabad,Lead,2020-05-22,,,
+E00298,Engineering,Hyderabad,Specialist,2022-04-29,,,
+E00299,Engineering,Pune,Associate,2021-07-01,,,
+E00300,Engineering,Pune,Specialist,2021-09-03,,,
+E00301,Engineering,Bengaluru,Associate,2023-09-13,2025-05-27,Voluntary,Compensation
+E00302,Engineering,Bengaluru,Associate,2023-01-08,,,
+E00303,Engineering,Bengaluru,Manager,2023-01-17,,,
+E00304,Engineering,Remote,Associate,2021-01-21,2024-08-01,Voluntary,Personal
+E00305,Engineering,Hyderabad,Specialist,2022-02-23,,,
+E00306,Engineering,Hyderabad,Specialist,2020-03-30,2024-10-08,Voluntary,Personal
+E00307,Engineering,Bengaluru,Specialist,2022-02-19,,,
+E00308,Engineering,Remote,Specialist,2023-08-28,,,
+E00309,Engineering,Hyderabad,Manager,2020-03-16,,,
+E00310,Engineering,Remote,Lead,2021-11-10,2025-05-23,Voluntary,Work-life balance
+E00311,Engineering,Hyderabad,Lead,2022-06-20,,,
+E00312,Engineering,Pune,Associate,2020-02-01,2024-11-06,Voluntary,Personal
+E00313,Engineering,Remote,Associate,2023-09-02,,,
+E00314,Engineering,Hyderabad,Specialist,2021-06-26,,,
+E00315,Engineering,Hyderabad,Associate,2023-08-23,,,
+E00316,Engineering,Remote,Associate,2023-10-13,,,
+E00317,Engineering,Bengaluru,Lead,2021-10-10,,,
+E00318,Engineering,Remote,Associate,2022-09-26,,,
+E00319,Engineering,Hyderabad,Specialist,2020-05-20,,,
+E00320,Engineering,Remote,Specialist,2021-08-11,,,
+E00321,Engineering,Remote,Specialist,2022-06-07,2024-12-27,Involuntary,Business restructuring
+E00322,Engineering,Remote,Associate,2023-12-12,,,
+E00323,Engineering,Hyderabad,Associate,2023-11-22,,,
+E00324,Engineering,Pune,Associate,2021-10-26,,,
+E00325,Engineering,Bengaluru,Associate,2022-02-06,,,
+E00326,Engineering,Bengaluru,Lead,2022-04-23,,,
+E00327,Engineering,Hyderabad,Specialist,2020-12-14,,,
+E00328,Engineering,Bengaluru,Associate,2022-02-22,,,
+E00329,Engineering,Hyderabad,Specialist,2023-04-09,2024-09-19,Voluntary,Career move
+E00330,Engineering,Bengaluru,Specialist,2021-06-04,,,
+E00331,Engineering,Remote,Specialist,2022-08-10,,,
+E00332,Engineering,Hyderabad,Manager,2020-11-19,2024-09-20,Voluntary,Work-life balance
+E00333,Engineering,Hyderabad,Manager,2023-04-18,,,
+E00334,Engineering,Hyderabad,Lead,2023-11-14,2024-11-28,Voluntary,Career move
+E00335,Engineering,Remote,Lead,2021-02-11,,,
+E00336,Engineering,Hyderabad,Specialist,2020-08-06,,,
+E00337,Engineering,Hyderabad,Specialist,2023-03-23,,,
+E00338,Engineering,Remote,Specialist,2020-02-14,,,
+E00339,Engineering,Hyderabad,Lead,2021-07-16,,,
+E00340,Engineering,Remote,Specialist,2020-04-10,2025-06-21,Voluntary,Compensation
+E00341,Engineering,Pune,Associate,2021-08-09,2024-06-21,Voluntary,Work-life balance
+E00342,Engineering,Hyderabad,Associate,2021-12-22,,,
+E00343,Engineering,Bengaluru,Specialist,2021-05-28,2025-12-11,Voluntary,Work-life balance
+E00344,Engineering,Bengaluru,Associate,2023-09-12,2024-08-27,Voluntary,Career move
+E00345,Engineering,Remote,Specialist,2020-07-17,,,
+E00346,Engineering,Pune,Associate,2021-09-24,,,
+E00347,Engineering,Pune,Associate,2022-01-17,,,
+E00348,Engineering,Hyderabad,Associate,2021-08-27,2025-07-31,Voluntary,Compensation
+E00349,Engineering,Hyderabad,Specialist,2021-02-15,,,
+E00350,Engineering,Bengaluru,Lead,2022-01-19,,,
+E00351,Engineering,Hyderabad,Lead,2020-12-02,,,
+E00352,Engineering,Remote,Associate,2022-09-13,,,
+E00353,Engineering,Pune,Specialist,2021-11-24,,,
+E00354,Engineering,Hyderabad,Manager,2020-06-03,,,
+E00355,Engineering,Pune,Manager,2023-10-17,2024-05-01,Voluntary,Career move
+E00356,Engineering,Bengaluru,Lead,2023-02-15,,,
+E00357,Engineering,Hyderabad,Associate,2020-01-29,,,
+E00358,Engineering,Bengaluru,Specialist,2022-01-24,,,
+E00359,Engineering,Bengaluru,Specialist,2023-04-12,,,
+E00360,Engineering,Hyderabad,Associate,2022-01-30,,,
+E00361,Engineering,Bengaluru,Manager,2020-02-21,,,
+E00362,Engineering,Remote,Associate,2021-11-02,,,
+E00363,Engineering,Bengaluru,Specialist,2020-05-09,,,
+E00364,Engineering,Hyderabad,Associate,2023-12-06,,,
+E00365,Engineering,Hyderabad,Associate,2020-10-13,,,
+E00366,Finance,Hyderabad,Associate,2022-10-05,2024-03-03,Voluntary,Work-life balance
+E00367,Finance,Hyderabad,Specialist,2023-01-05,,,
+E00368,Finance,Remote,Specialist,2023-10-05,2024-12-05,Voluntary,Compensation
+E00369,Finance,Bengaluru,Specialist,2023-01-11,,,
+E00370,Finance,Remote,Specialist,2020-11-12,,,
+E00371,Finance,Bengaluru,Manager,2022-09-29,,,
+E00372,Finance,Hyderabad,Associate,2021-07-26,,,
+E00373,Finance,Bengaluru,Associate,2022-06-27,,,
+E00374,Finance,Hyderabad,Specialist,2022-01-12,,,
+E00375,Finance,Remote,Specialist,2023-01-20,,,
+E00376,Finance,Bengaluru,Associate,2020-05-04,,,
+E00377,Finance,Remote,Lead,2020-09-07,,,
+E00378,Finance,Bengaluru,Specialist,2020-07-06,,,
+E00379,Finance,Remote,Associate,2023-05-07,,,
+E00380,Finance,Hyderabad,Associate,2021-11-14,2024-12-03,Voluntary,Compensation
+E00381,Finance,Hyderabad,Lead,2023-03-02,,,
+E00382,Finance,Hyderabad,Associate,2023-02-09,,,
+E00383,Finance,Hyderabad,Associate,2021-04-22,2024-03-12,Involuntary,Business restructuring
+E00384,Finance,Hyderabad,Lead,2023-05-05,,,
+E00385,Finance,Remote,Specialist,2020-10-23,,,
+E00386,Finance,Hyderabad,Lead,2020-12-23,2025-07-06,Involuntary,Performance
+E00387,Finance,Hyderabad,Specialist,2020-09-26,,,
+E00388,Finance,Bengaluru,Associate,2021-05-02,2025-09-14,Involuntary,Performance
+E00389,Finance,Hyderabad,Specialist,2021-06-27,2024-08-07,Voluntary,Career move
+E00390,Finance,Hyderabad,Associate,2022-12-13,,,
+E00391,Finance,Pune,Specialist,2022-07-07,,,
+E00392,Finance,Bengaluru,Associate,2020-08-11,,,
+E00393,Finance,Hyderabad,Specialist,2023-06-13,,,
+E00394,Finance,Bengaluru,Specialist,2023-09-11,,,
+E00395,Finance,Hyderabad,Specialist,2020-03-04,,,
+E00396,Finance,Bengaluru,Associate,2022-04-02,,,
+E00397,Finance,Remote,Associate,2023-12-29,,,
+E00398,Finance,Hyderabad,Associate,2020-06-14,,,
+E00399,Finance,Hyderabad,Specialist,2020-09-15,,,
+E00400,Finance,Pune,Associate,2023-01-28,2024-01-17,Voluntary,Career move
+E00401,Finance,Bengaluru,Specialist,2023-05-08,,,
+E00402,Finance,Bengaluru,Lead,2023-05-24,,,
+E00403,Finance,Remote,Specialist,2020-08-22,2025-01-02,Voluntary,Personal
+E00404,Finance,Pune,Associate,2023-02-03,2025-03-12,Involuntary,Business restructuring
+E00405,Finance,Remote,Associate,2022-07-13,,,
+E00406,Finance,Bengaluru,Specialist,2022-07-17,2024-01-18,Voluntary,Career move
+E00407,Finance,Bengaluru,Specialist,2021-10-02,,,
+E00408,Finance,Remote,Specialist,2022-02-05,,,
+E00409,Finance,Hyderabad,Lead,2022-08-29,,,
+E00410,Finance,Bengaluru,Specialist,2020-07-09,,,
+E00411,Finance,Pune,Specialist,2022-02-02,,,
+E00412,Finance,Remote,Specialist,2023-04-16,2024-03-24,Voluntary,Personal
+E00413,Finance,Hyderabad,Associate,2023-10-04,,,
+E00414,Finance,Remote,Associate,2023-09-24,,,
+E00415,Finance,Remote,Specialist,2020-04-15,,,
+E00416,Finance,Hyderabad,Specialist,2021-12-21,,,
+E00417,Finance,Bengaluru,Associate,2020-11-12,,,
+E00418,Finance,Bengaluru,Specialist,2020-08-09,,,
+E00419,Finance,Pune,Specialist,2020-08-23,,,
+E00420,Finance,Pune,Manager,2022-05-28,,,
+E00421,Finance,Bengaluru,Specialist,2023-06-27,,,
+E00422,Finance,Bengaluru,Specialist,2020-02-23,,,
+E00423,Finance,Hyderabad,Associate,2023-11-21,,,
+E00424,Finance,Pune,Manager,2023-12-10,,,
+E00425,Finance,Hyderabad,Lead,2021-12-19,2024-11-12,Voluntary,Career move
+E00426,Finance,Bengaluru,Associate,2023-03-05,,,
+E00427,Finance,Remote,Associate,2023-07-20,,,
+E00428,Finance,Hyderabad,Associate,2022-12-22,2025-07-13,Voluntary,Compensation
+E00429,Finance,Hyderabad,Associate,2021-11-29,,,
+E00430,Finance,Pune,Specialist,2021-10-26,,,
+E00431,Finance,Remote,Associate,2020-06-22,,,
+E00432,Finance,Hyderabad,Associate,2023-06-19,,,
+E00433,Finance,Bengaluru,Specialist,2022-06-26,,,
+E00434,Finance,Bengaluru,Associate,2022-06-24,,,
+E00435,Finance,Hyderabad,Associate,2022-11-15,,,
+E00436,People,Bengaluru,Specialist,2021-08-03,,,
+E00437,People,Bengaluru,Associate,2022-12-15,,,
+E00438,People,Remote,Associate,2022-03-20,,,
+E00439,People,Hyderabad,Associate,2021-02-22,,,
+E00440,People,Pune,Associate,2020-10-08,2024-04-27,Voluntary,Compensation
+E00441,People,Hyderabad,Specialist,2020-09-02,,,
+E00442,People,Hyderabad,Specialist,2020-12-25,,,
+E00443,People,Bengaluru,Lead,2021-04-16,2024-04-30,Voluntary,Personal
+E00444,People,Hyderabad,Lead,2021-12-26,2025-08-29,Voluntary,Personal
+E00445,People,Bengaluru,Specialist,2020-03-27,,,
+E00446,People,Remote,Specialist,2020-06-08,,,
+E00447,People,Bengaluru,Specialist,2023-03-20,,,
+E00448,People,Hyderabad,Associate,2021-08-15,,,
+E00449,People,Hyderabad,Manager,2021-10-27,,,
+E00450,People,Pune,Lead,2022-07-31,,,
+E00451,People,Bengaluru,Associate,2020-06-29,,,
+E00452,People,Bengaluru,Specialist,2022-06-11,,,
+E00453,People,Remote,Specialist,2022-03-21,,,
+E00454,People,Hyderabad,Associate,2021-03-29,,,
+E00455,People,Bengaluru,Specialist,2022-11-11,,,
+E00456,People,Remote,Associate,2021-02-01,,,
+E00457,People,Pune,Associate,2023-08-14,,,
+E00458,People,Hyderabad,Associate,2020-10-26,2024-09-02,Voluntary,Compensation
+E00459,People,Pune,Specialist,2020-11-09,,,
+E00460,People,Remote,Specialist,2020-12-28,,,
+E00461,People,Pune,Specialist,2022-08-08,,,
+E00462,People,Bengaluru,Lead,2022-07-08,,,
+E00463,People,Bengaluru,Specialist,2023-08-09,,,
+E00464,People,Hyderabad,Associate,2023-07-08,2025-08-23,Voluntary,Work-life balance
+E00465,People,Bengaluru,Associate,2022-08-18,,,
+E00466,People,Bengaluru,Associate,2021-07-16,,,
+E00467,People,Hyderabad,Specialist,2020-05-31,,,
+E00468,People,Bengaluru,Associate,2020-04-26,,,
+E00469,People,Remote,Lead,2023-08-13,,,
+E00470,People,Bengaluru,Associate,2023-06-13,,,
+E00471,Sales,Bengaluru,Lead,2023-04-03,,,
+E00472,Sales,Bengaluru,Lead,2020-03-25,,,
+E00473,Sales,Hyderabad,Specialist,2023-08-27,,,
+E00474,Sales,Hyderabad,Associate,2022-10-23,,,
+E00475,Sales,Pune,Lead,2020-07-30,2024-12-28,Voluntary,Career move
+E00476,Sales,Bengaluru,Associate,2020-06-21,,,
+E00477,Sales,Pune,Manager,2021-05-22,,,
+E00478,Sales,Bengaluru,Associate,2022-12-09,,,
+E00479,Sales,Remote,Associate,2022-02-02,2025-08-07,Voluntary,Compensation
+E00480,Sales,Bengaluru,Associate,2021-11-23,,,
+E00481,Sales,Bengaluru,Associate,2023-07-16,2024-07-02,Voluntary,Personal
+E00482,Sales,Bengaluru,Associate,2020-07-12,,,
+E00483,Sales,Pune,Specialist,2021-05-31,,,
+E00484,Sales,Remote,Associate,2023-05-19,2024-04-03,Voluntary,Personal
+E00485,Sales,Bengaluru,Lead,2023-04-08,,,
+E00486,Sales,Remote,Specialist,2021-09-27,,,
+E00487,Sales,Hyderabad,Specialist,2022-03-13,,,
+E00488,Sales,Hyderabad,Associate,2020-06-22,,,
+E00489,Sales,Pune,Specialist,2021-11-03,,,
+E00490,Sales,Remote,Associate,2023-11-04,2024-10-30,Voluntary,Compensation
+E00491,Sales,Bengaluru,Associate,2023-10-05,,,
+E00492,Sales,Hyderabad,Manager,2022-01-12,,,
+E00493,Sales,Remote,Specialist,2021-11-30,,,
+E00494,Sales,Remote,Associate,2021-04-08,,,
+E00495,Sales,Pune,Associate,2021-08-28,,,
+E00496,Sales,Pune,Lead,2023-01-10,,,
+E00497,Sales,Bengaluru,Lead,2020-03-18,2024-03-09,Voluntary,Personal
+E00498,Sales,Hyderabad,Associate,2023-06-19,2024-06-20,Involuntary,Business restructuring
+E00499,Sales,Hyderabad,Specialist,2020-11-28,,,
+E00500,Sales,Pune,Associate,2023-07-03,,,
+E00501,Sales,Hyderabad,Associate,2022-06-15,2025-05-09,Involuntary,Business restructuring
+E00502,Sales,Remote,Specialist,2021-05-01,2025-04-05,Voluntary,Compensation
+E00503,Sales,Hyderabad,Associate,2022-07-08,2024-04-25,Voluntary,Personal
+E00504,Sales,Remote,Associate,2022-08-18,2024-10-12,Voluntary,Personal
+E00505,Sales,Remote,Manager,2023-10-21,2024-01-10,Voluntary,Work-life balance
+E00506,Sales,Pune,Specialist,2022-08-03,,,
+E00507,Sales,Bengaluru,Manager,2022-10-26,2025-09-28,Voluntary,Personal
+E00508,Sales,Pune,Associate,2021-02-12,2025-01-31,Voluntary,Compensation
+E00509,Sales,Hyderabad,Specialist,2021-05-27,2025-11-24,Voluntary,Work-life balance
+E00510,Sales,Bengaluru,Associate,2022-01-30,,,
+E00511,Sales,Remote,Associate,2022-11-22,,,
+E00512,Sales,Hyderabad,Lead,2020-11-24,,,
+E00513,Sales,Pune,Associate,2020-10-28,2025-04-03,Voluntary,Career move
+E00514,Sales,Pune,Lead,2021-03-30,,,
+E00515,Sales,Bengaluru,Associate,2020-02-24,,,
+E00516,Sales,Hyderabad,Manager,2022-02-04,,,
+E00517,Sales,Hyderabad,Associate,2022-02-06,2024-01-14,Voluntary,Career move
+E00518,Sales,Pune,Specialist,2020-07-21,,,
+E00519,Sales,Hyderabad,Associate,2020-10-26,,,
+E00520,Sales,Bengaluru,Associate,2022-08-25,,,
+E00521,Sales,Bengaluru,Specialist,2023-12-15,,,
+E00522,Sales,Hyderabad,Associate,2020-06-11,,,
+E00523,Sales,Bengaluru,Specialist,2020-11-02,,,
+E00524,Sales,Bengaluru,Specialist,2022-12-16,,,
+E00525,Sales,Hyderabad,Associate,2021-05-01,2024-06-12,Voluntary,Personal
+E00526,Sales,Bengaluru,Specialist,2022-05-09,2024-08-01,Voluntary,Career move
+E00527,Sales,Hyderabad,Lead,2020-05-08,2025-07-26,Involuntary,Business restructuring
+E00528,Sales,Bengaluru,Specialist,2023-05-07,,,
+E00529,Sales,Hyderabad,Associate,2023-03-23,,,
+E00530,Sales,Hyderabad,Associate,2022-05-29,2024-02-23,Involuntary,Business restructuring
+E00531,Sales,Bengaluru,Specialist,2023-03-14,,,
+E00532,Sales,Bengaluru,Associate,2020-06-24,,,
+E00533,Sales,Bengaluru,Specialist,2022-12-13,,,
+E00534,Sales,Bengaluru,Associate,2022-11-05,,,
+E00535,Sales,Hyderabad,Associate,2022-08-20,,,
+E00536,Sales,Hyderabad,Associate,2022-02-03,2024-04-02,Voluntary,Personal
+E00537,Sales,Hyderabad,Specialist,2020-05-18,,,
+E00538,Sales,Hyderabad,Specialist,2023-07-10,,,
+E00539,Sales,Hyderabad,Associate,2021-11-11,2024-01-13,Voluntary,Personal
+E00540,Sales,Pune,Associate,2021-11-24,,,
+E00541,Sales,Bengaluru,Specialist,2023-11-03,2025-05-20,Voluntary,Compensation
+E00542,Sales,Hyderabad,Associate,2023-07-17,,,
+E00543,Sales,Hyderabad,Associate,2022-07-26,,,
+E00544,Sales,Remote,Associate,2021-02-12,2025-03-21,Voluntary,Work-life balance
+E00545,Sales,Bengaluru,Manager,2021-09-27,,,
+E00546,Sales,Bengaluru,Associate,2023-01-17,,,
+E00547,Sales,Hyderabad,Associate,2023-08-17,2024-09-24,Involuntary,Performance
+E00548,Sales,Remote,Associate,2020-04-07,,,
+E00549,Sales,Pune,Associate,2020-09-11,,,
+E00550,Sales,Pune,Lead,2022-03-30,2025-12-14,Involuntary,Business restructuring
+E00551,Sales,Hyderabad,Associate,2022-03-02,,,
+E00552,Sales,Bengaluru,Manager,2023-11-18,2024-02-07,Voluntary,Career move
+E00553,Sales,Hyderabad,Associate,2022-11-29,,,
+E00554,Sales,Hyderabad,Specialist,2022-05-19,,,
+E00555,Sales,Bengaluru,Associate,2021-01-04,2024-03-22,Voluntary,Compensation
+E00556,Sales,Hyderabad,Associate,2020-06-12,,,
+E00557,Sales,Bengaluru,Associate,2022-07-02,2025-10-31,Involuntary,Performance
+E00558,Sales,Bengaluru,Associate,2023-11-13,,,
+E00559,Sales,Bengaluru,Associate,2021-12-23,,,
+E00560,Sales,Remote,Manager,2023-08-02,,,
+E00561,Sales,Bengaluru,Associate,2020-06-02,,,
+E00562,Sales,Pune,Specialist,2022-11-16,2024-10-25,Involuntary,Performance
+E00563,Sales,Hyderabad,Specialist,2020-03-04,,,
+E00564,Sales,Hyderabad,Associate,2022-06-16,,,
+E00565,Sales,Bengaluru,Associate,2023-08-14,,,
+E00566,Sales,Hyderabad,Associate,2023-03-07,,,
+E00567,Sales,Remote,Associate,2022-07-10,,,
+E00568,Sales,Bengaluru,Specialist,2020-06-06,2025-11-07,Voluntary,Work-life balance
+E00569,Sales,Hyderabad,Associate,2022-03-26,,,
+E00570,Sales,Hyderabad,Associate,2020-08-20,2024-06-09,Voluntary,Personal
+E00571,Sales,Bengaluru,Specialist,2022-11-26,,,
+E00572,Sales,Pune,Specialist,2021-06-20,,,
+E00573,Sales,Remote,Associate,2021-03-15,,,
+E00574,Sales,Hyderabad,Associate,2022-10-02,2025-06-11,Voluntary,Compensation
+E00575,Sales,Bengaluru,Lead,2020-05-31,,,
+E00576,Sales,Remote,Lead,2022-06-30,,,
+E00577,Sales,Bengaluru,Specialist,2021-10-16,,,
+E00578,Sales,Bengaluru,Lead,2023-01-31,,,
+E00579,Sales,Pune,Manager,2020-11-18,,,
+E00580,Sales,Hyderabad,Associate,2023-07-30,2024-03-03,Voluntary,Compensation
+E00581,Sales,Hyderabad,Associate,2021-04-04,,,
+E00582,Sales,Hyderabad,Specialist,2020-10-11,,,
+E00583,Sales,Bengaluru,Associate,2022-01-09,2025-08-05,Voluntary,Career move
+E00584,Sales,Hyderabad,Lead,2023-02-03,,,
+E00585,Sales,Hyderabad,Manager,2020-05-14,2025-11-30,Voluntary,Personal
+E00586,Sales,Bengaluru,Specialist,2022-09-07,2025-03-27,Voluntary,Work-life balance
+E00587,Sales,Hyderabad,Manager,2023-03-23,,,
+E00588,Sales,Hyderabad,Specialist,2023-08-08,,,
+E00589,Sales,Hyderabad,Lead,2022-11-25,2025-02-17,Voluntary,Work-life balance
+E00590,Sales,Bengaluru,Associate,2023-02-03,,,
+E00591,Sales,Bengaluru,Lead,2020-09-21,,,
+E00592,Sales,Pune,Specialist,2020-04-23,2024-06-09,Voluntary,Career move
+E00593,Sales,Hyderabad,Associate,2021-09-14,2024-12-17,Voluntary,Compensation
+E00594,Sales,Hyderabad,Manager,2023-12-23,2024-07-04,Voluntary,Personal
+E00595,Sales,Remote,Lead,2022-11-28,2025-01-25,Voluntary,Work-life balance
+E00596,Sales,Hyderabad,Manager,2021-05-28,,,
+E00597,Sales,Hyderabad,Associate,2021-07-16,,,
+E00598,Sales,Hyderabad,Specialist,2022-12-28,,,
+E00599,Sales,Remote,Associate,2023-04-27,,,
+E00600,Sales,Bengaluru,Lead,2023-09-11,2024-11-06,Voluntary,Compensation
+E00601,Sales,Pune,Specialist,2021-11-22,,,
+E00602,Sales,Hyderabad,Manager,2020-02-28,,,
+E00603,Sales,Hyderabad,Associate,2023-03-27,2024-02-03,Voluntary,Personal
+E00604,Sales,Bengaluru,Specialist,2023-03-17,,,
+E00605,Sales,Remote,Specialist,2022-10-16,2024-03-22,Voluntary,Career move
+E00606,Sales,Remote,Specialist,2023-08-07,,,
+E00607,Sales,Bengaluru,Specialist,2023-11-03,2024-01-09,Voluntary,Compensation
+E00608,Sales,Hyderabad,Associate,2023-11-11,,,
+E00609,Sales,Bengaluru,Associate,2022-09-18,2024-12-04,Voluntary,Work-life balance
+E00610,Sales,Hyderabad,Specialist,2020-10-21,2025-07-16,Voluntary,Personal
+E00611,Sales,Remote,Associate,2021-12-08,,,
+E00612,Sales,Bengaluru,Associate,2022-01-28,,,
+E00613,Sales,Bengaluru,Associate,2021-05-10,,,
+E00614,Sales,Hyderabad,Associate,2021-05-22,,,
+E00615,Sales,Remote,Associate,2022-02-25,,,
+E00616,Sales,Pune,Manager,2020-11-23,,,
+E00617,Sales,Hyderabad,Associate,2021-10-02,2024-05-18,Involuntary,Business restructuring
+E00618,Sales,Bengaluru,Lead,2022-11-20,,,
+E00619,Sales,Hyderabad,Manager,2022-10-15,2025-08-27,Voluntary,Compensation
+E00620,Sales,Bengaluru,Associate,2022-11-01,,,
+E00621,Sales,Bengaluru,Associate,2023-04-09,2025-04-18,Voluntary,Career move
+E00622,Sales,Bengaluru,Lead,2022-10-10,2024-04-30,Voluntary,Personal
+E00623,Sales,Bengaluru,Specialist,2023-10-09,,,
+E00624,Sales,Bengaluru,Lead,2020-08-08,,,
+E00625,Sales,Pune,Associate,2022-01-19,,,
+E00626,Sales,Hyderabad,Specialist,2022-03-31,,,
+E00627,Sales,Bengaluru,Associate,2022-01-12,,,
+E00628,Sales,Bengaluru,Specialist,2022-10-29,,,
+E00629,Sales,Bengaluru,Associate,2023-06-30,,,
+E00630,Sales,Bengaluru,Lead,2020-07-17,,,
+E00631,Sales,Bengaluru,Associate,2021-11-25,,,
+E00632,Sales,Hyderabad,Specialist,2020-10-22,,,
+E00633,Sales,Hyderabad,Associate,2022-10-21,,,
+E00634,Sales,Pune,Specialist,2021-11-13,,,
+E00635,Sales,Bengaluru,Specialist,2020-11-01,,,
+E00636,Customer Operations,Bengaluru,Specialist,2024-01-08,,,
+E00637,Customer Operations,Bengaluru,Manager,2024-01-11,,,
+E00638,Customer Operations,Pune,Specialist,2024-01-08,2024-05-21,Voluntary,Personal
+E00639,Customer Operations,Bengaluru,Associate,2024-01-06,2024-03-20,Voluntary,Career move
+E00640,Customer Operations,Pune,Lead,2024-01-01,2024-09-04,Voluntary,Work-life balance
+E00641,Customer Operations,Bengaluru,Associate,2024-01-15,2024-08-15,Voluntary,Career move
+E00642,Customer Operations,Hyderabad,Associate,2024-01-23,2024-12-23,Voluntary,Career move
+E00643,Customer Operations,Pune,Associate,2024-01-23,,,
+E00644,Customer Operations,Pune,Specialist,2024-01-04,,,
+E00645,Engineering,Hyderabad,Associate,2024-01-11,,,
+E00646,Engineering,Remote,Specialist,2024-01-22,,,
+E00647,Engineering,Hyderabad,Associate,2024-01-21,,,
+E00648,Engineering,Bengaluru,Associate,2024-01-13,2025-04-30,Voluntary,Compensation
+E00649,Engineering,Bengaluru,Associate,2024-01-28,,,
+E00650,Finance,Pune,Lead,2024-01-23,,,
+E00651,Finance,Hyderabad,Associate,2024-01-19,,,
+E00652,Finance,Hyderabad,Associate,2024-01-04,,,
+E00653,Finance,Bengaluru,Specialist,2024-01-12,,,
+E00654,People,Hyderabad,Associate,2024-01-20,,,
+E00655,Sales,Bengaluru,Specialist,2024-01-16,2025-10-30,Voluntary,Compensation
+E00656,Sales,Remote,Associate,2024-01-21,2024-05-16,Involuntary,Performance
+E00657,Sales,Bengaluru,Associate,2024-01-06,,,
+E00658,Sales,Pune,Specialist,2024-01-11,,,
+E00659,Customer Operations,Remote,Specialist,2024-02-07,,,
+E00660,Customer Operations,Bengaluru,Associate,2024-02-27,,,
+E00661,Customer Operations,Remote,Associate,2024-02-24,2024-05-02,Voluntary,Work-life balance
+E00662,Customer Operations,Bengaluru,Specialist,2024-02-13,2024-07-19,Voluntary,Career move
+E00663,Customer Operations,Hyderabad,Specialist,2024-02-28,,,
+E00664,Customer Operations,Hyderabad,Specialist,2024-02-28,,,
+E00665,Customer Operations,Bengaluru,Associate,2024-02-19,2024-09-05,Voluntary,Compensation
+E00666,Engineering,Hyderabad,Specialist,2024-02-05,,,
+E00667,Engineering,Remote,Associate,2024-02-25,,,
+E00668,Engineering,Bengaluru,Associate,2024-02-04,2024-08-10,Voluntary,Work-life balance
+E00669,Engineering,Remote,Lead,2024-02-10,,,
+E00670,Engineering,Bengaluru,Associate,2024-02-29,,,
+E00671,Finance,Bengaluru,Associate,2024-02-19,,,
+E00672,Finance,Bengaluru,Specialist,2024-02-09,,,
+E00673,People,Bengaluru,Associate,2024-02-23,,,
+E00674,People,Hyderabad,Associate,2024-02-29,,,
+E00675,People,Bengaluru,Associate,2024-02-24,,,
+E00676,Sales,Hyderabad,Lead,2024-02-01,,,
+E00677,Sales,Hyderabad,Specialist,2024-02-10,,,
+E00678,Sales,Bengaluru,Manager,2024-02-23,,,
+E00679,Sales,Hyderabad,Manager,2024-02-08,2024-03-08,Voluntary,Personal
+E00680,Sales,Pune,Associate,2024-02-15,,,
+E00681,Customer Operations,Bengaluru,Associate,2024-03-05,2024-04-02,Involuntary,Performance
+E00682,Customer Operations,Bengaluru,Associate,2024-03-16,,,
+E00683,Customer Operations,Bengaluru,Associate,2024-03-10,2025-03-09,Involuntary,Performance
+E00684,Customer Operations,Bengaluru,Lead,2024-03-21,2024-06-04,Voluntary,Compensation
+E00685,Customer Operations,Pune,Lead,2024-03-28,2025-01-23,Voluntary,Work-life balance
+E00686,Customer Operations,Hyderabad,Lead,2024-03-07,,,
+E00687,Customer Operations,Pune,Lead,2024-03-03,,,
+E00688,Engineering,Hyderabad,Specialist,2024-03-21,2025-03-21,Voluntary,Personal
+E00689,Engineering,Pune,Associate,2024-03-13,,,
+E00690,Engineering,Bengaluru,Specialist,2024-03-02,,,
+E00691,Engineering,Bengaluru,Specialist,2024-03-18,,,
+E00692,Engineering,Bengaluru,Lead,2024-03-12,2025-10-05,Voluntary,Compensation
+E00693,Engineering,Pune,Associate,2024-03-19,,,
+E00694,Finance,Bengaluru,Associate,2024-03-17,,,
+E00695,Finance,Hyderabad,Associate,2024-03-17,,,
+E00696,People,Hyderabad,Specialist,2024-03-22,,,
+E00697,People,Hyderabad,Specialist,2024-03-15,,,
+E00698,Sales,Remote,Associate,2024-03-22,,,
+E00699,Sales,Bengaluru,Associate,2024-03-24,2024-09-20,Voluntary,Work-life balance
+E00700,Sales,Pune,Associate,2024-03-08,,,
+E00701,Sales,Bengaluru,Associate,2024-03-09,,,
+E00702,Sales,Bengaluru,Lead,2024-03-07,2024-08-26,Voluntary,Work-life balance
+E00703,Sales,Bengaluru,Specialist,2024-03-13,2024-10-29,Voluntary,Compensation
+E00704,Customer Operations,Remote,Specialist,2024-04-19,,,
+E00705,Customer Operations,Hyderabad,Specialist,2024-04-24,2025-12-30,Voluntary,Career move
+E00706,Customer Operations,Pune,Specialist,2024-04-16,2024-06-24,Voluntary,Compensation
+E00707,Customer Operations,Pune,Associate,2024-04-19,2025-01-22,Voluntary,Personal
+E00708,Customer Operations,Hyderabad,Specialist,2024-04-21,,,
+E00709,Customer Operations,Bengaluru,Specialist,2024-04-19,,,
+E00710,Customer Operations,Pune,Associate,2024-04-30,,,
+E00711,Engineering,Remote,Associate,2024-04-14,,,
+E00712,Engineering,Hyderabad,Specialist,2024-04-25,2024-09-13,Involuntary,Performance
+E00713,Engineering,Remote,Specialist,2024-04-20,,,
+E00714,Engineering,Bengaluru,Associate,2024-04-21,2024-05-04,Voluntary,Compensation
+E00715,Engineering,Hyderabad,Specialist,2024-04-02,,,
+E00716,Finance,Bengaluru,Associate,2024-04-17,,,
+E00717,Finance,Pune,Associate,2024-04-22,,,
+E00718,People,Bengaluru,Specialist,2024-04-25,,,
+E00719,Sales,Hyderabad,Associate,2024-04-14,,,
+E00720,Sales,Hyderabad,Specialist,2024-04-05,2025-05-30,Voluntary,Career move
+E00721,Sales,Hyderabad,Associate,2024-04-24,,,
+E00722,Sales,Bengaluru,Associate,2024-04-03,,,
+E00723,Customer Operations,Hyderabad,Manager,2024-05-31,2025-10-06,Voluntary,Work-life balance
+E00724,Customer Operations,Pune,Specialist,2024-05-05,2025-07-18,Voluntary,Career move
+E00725,Customer Operations,Pune,Associate,2024-05-14,,,
+E00726,Customer Operations,Pune,Associate,2024-05-15,,,
+E00727,Customer Operations,Pune,Associate,2024-05-19,,,
+E00728,Engineering,Pune,Associate,2024-05-09,,,
+E00729,Engineering,Bengaluru,Specialist,2024-05-06,,,
+E00730,Engineering,Pune,Specialist,2024-05-16,,,
+E00731,Engineering,Hyderabad,Specialist,2024-05-18,,,
+E00732,Engineering,Bengaluru,Associate,2024-05-13,,,
+E00733,Engineering,Bengaluru,Associate,2024-05-28,,,
+E00734,Engineering,Bengaluru,Specialist,2024-05-26,,,
+E00735,Finance,Remote,Associate,2024-05-22,,,
+E00736,Finance,Bengaluru,Manager,2024-05-18,,,
+E00737,Finance,Bengaluru,Specialist,2024-05-14,,,
+E00738,People,Hyderabad,Lead,2024-05-11,,,
+E00739,Sales,Bengaluru,Specialist,2024-05-21,2024-09-17,Voluntary,Compensation
+E00740,Sales,Pune,Specialist,2024-05-22,2025-05-20,Voluntary,Personal
+E00741,Sales,Pune,Specialist,2024-05-19,,,
+E00742,Sales,Bengaluru,Associate,2024-05-22,2025-02-08,Voluntary,Work-life balance
+E00743,Sales,Hyderabad,Associate,2024-05-18,2025-11-21,Involuntary,Performance
+E00744,Customer Operations,Bengaluru,Associate,2024-06-22,,,
+E00745,Customer Operations,Bengaluru,Specialist,2024-06-15,2024-12-15,Voluntary,Compensation
+E00746,Customer Operations,Hyderabad,Associate,2024-06-04,2024-12-10,Voluntary,Work-life balance
+E00747,Customer Operations,Remote,Specialist,2024-06-19,2024-11-11,Voluntary,Compensation
+E00748,Customer Operations,Remote,Associate,2024-06-29,2025-06-11,Voluntary,Work-life balance
+E00749,Engineering,Hyderabad,Lead,2024-06-11,,,
+E00750,Engineering,Hyderabad,Lead,2024-06-13,2024-12-09,Voluntary,Work-life balance
+E00751,Engineering,Bengaluru,Specialist,2024-06-24,,,
+E00752,Engineering,Bengaluru,Associate,2024-06-25,,,
+E00753,Finance,Bengaluru,Specialist,2024-06-13,,,
+E00754,Finance,Remote,Specialist,2024-06-13,,,
+E00755,Finance,Pune,Associate,2024-06-05,,,
+E00756,Finance,Bengaluru,Associate,2024-06-09,,,
+E00757,Sales,Pune,Lead,2024-06-04,,,
+E00758,Sales,Bengaluru,Manager,2024-06-16,,,
+E00759,Sales,Bengaluru,Associate,2024-06-13,2025-06-19,Voluntary,Career move
+E00760,Customer Operations,Pune,Specialist,2024-07-08,2025-09-12,Voluntary,Compensation
+E00761,Customer Operations,Bengaluru,Associate,2024-07-10,,,
+E00762,Customer Operations,Pune,Associate,2024-07-12,2024-10-30,Voluntary,Personal
+E00763,Customer Operations,Bengaluru,Associate,2024-07-21,2024-11-03,Involuntary,Performance
+E00764,Customer Operations,Bengaluru,Specialist,2024-07-25,2025-04-01,Voluntary,Work-life balance
+E00765,Engineering,Bengaluru,Lead,2024-07-26,,,
+E00766,Engineering,Bengaluru,Lead,2024-07-29,,,
+E00767,Engineering,Bengaluru,Manager,2024-07-26,2024-08-05,Voluntary,Personal
+E00768,Engineering,Hyderabad,Associate,2024-07-15,2025-04-16,Voluntary,Compensation
+E00769,Finance,Hyderabad,Associate,2024-07-31,,,
+E00770,Finance,Remote,Associate,2024-07-13,,,
+E00771,Finance,Bengaluru,Associate,2024-07-02,,,
+E00772,People,Remote,Associate,2024-07-05,,,
+E00773,People,Remote,Lead,2024-07-21,2025-12-18,Involuntary,Business restructuring
+E00774,People,Bengaluru,Associate,2024-07-29,2024-09-14,Voluntary,Compensation
+E00775,Sales,Bengaluru,Specialist,2024-07-29,,,
+E00776,Sales,Pune,Associate,2024-07-10,,,
+E00777,Sales,Hyderabad,Associate,2024-07-12,,,
+E00778,Sales,Bengaluru,Associate,2024-07-17,,,
+E00779,Sales,Bengaluru,Associate,2024-07-13,2024-11-26,Voluntary,Personal
+E00780,Customer Operations,Bengaluru,Lead,2024-08-13,,,
+E00781,Customer Operations,Bengaluru,Associate,2024-08-06,,,
+E00782,Customer Operations,Pune,Specialist,2024-08-20,2025-06-22,Voluntary,Career move
+E00783,Customer Operations,Bengaluru,Specialist,2024-08-30,2025-12-30,Voluntary,Compensation
+E00784,Customer Operations,Bengaluru,Manager,2024-08-04,,,
+E00785,Customer Operations,Remote,Associate,2024-08-08,2025-03-26,Involuntary,Performance
+E00786,Customer Operations,Bengaluru,Associate,2024-08-29,2025-10-09,Voluntary,Career move
+E00787,Engineering,Pune,Lead,2024-08-23,,,
+E00788,Engineering,Bengaluru,Manager,2024-08-30,,,
+E00789,Engineering,Hyderabad,Associate,2024-08-18,,,
+E00790,People,Pune,Associate,2024-08-25,2025-11-26,Voluntary,Compensation
+E00791,People,Hyderabad,Specialist,2024-08-06,,,
+E00792,Sales,Hyderabad,Specialist,2024-08-01,,,
+E00793,Sales,Bengaluru,Associate,2024-08-24,,,
+E00794,Sales,Remote,Associate,2024-08-13,2025-08-24,Voluntary,Personal
+E00795,Sales,Hyderabad,Specialist,2024-08-01,2024-10-30,Voluntary,Career move
+E00796,Sales,Hyderabad,Specialist,2024-08-05,2024-10-26,Voluntary,Work-life balance
+E00797,Customer Operations,Hyderabad,Associate,2024-09-29,,,
+E00798,Customer Operations,Hyderabad,Associate,2024-09-27,2025-03-10,Voluntary,Compensation
+E00799,Customer Operations,Bengaluru,Associate,2024-09-02,,,
+E00800,Customer Operations,Remote,Associate,2024-09-12,2024-12-22,Voluntary,Career move
+E00801,Customer Operations,Hyderabad,Specialist,2024-09-22,2025-05-23,Voluntary,Compensation
+E00802,Customer Operations,Remote,Associate,2024-09-25,,,
+E00803,Customer Operations,Hyderabad,Associate,2024-09-16,,,
+E00804,Customer Operations,Bengaluru,Associate,2024-09-24,,,
+E00805,Engineering,Remote,Specialist,2024-09-30,2025-11-07,Voluntary,Work-life balance
+E00806,Engineering,Remote,Manager,2024-09-27,,,
+E00807,Engineering,Bengaluru,Specialist,2024-09-29,2025-03-20,Voluntary,Personal
+E00808,Engineering,Hyderabad,Specialist,2024-09-12,,,
+E00809,Engineering,Bengaluru,Associate,2024-09-10,,,
+E00810,Finance,Bengaluru,Associate,2024-09-06,,,
+E00811,Finance,Bengaluru,Associate,2024-09-14,,,
+E00812,Finance,Remote,Associate,2024-09-17,,,
+E00813,Finance,Bengaluru,Associate,2024-09-30,2024-12-09,Voluntary,Career move
+E00814,People,Hyderabad,Associate,2024-09-09,,,
+E00815,People,Bengaluru,Lead,2024-09-10,,,
+E00816,People,Pune,Associate,2024-09-18,2025-01-11,Voluntary,Work-life balance
+E00817,Sales,Pune,Associate,2024-09-22,,,
+E00818,Sales,Pune,Associate,2024-09-12,,,
+E00819,Sales,Remote,Associate,2024-09-29,2025-10-25,Voluntary,Career move
+E00820,Sales,Hyderabad,Associate,2024-09-07,,,
+E00821,Sales,Pune,Lead,2024-09-14,,,
+E00822,Customer Operations,Remote,Associate,2024-10-06,2025-06-10,Voluntary,Personal
+E00823,Customer Operations,Hyderabad,Associate,2024-10-03,,,
+E00824,Customer Operations,Bengaluru,Associate,2024-10-25,2025-02-17,Voluntary,Compensation
+E00825,Customer Operations,Bengaluru,Manager,2024-10-23,,,
+E00826,Customer Operations,Bengaluru,Specialist,2024-10-19,,,
+E00827,Customer Operations,Remote,Specialist,2024-10-05,2025-02-01,Involuntary,Business restructuring
+E00828,Customer Operations,Bengaluru,Associate,2024-10-25,,,
+E00829,Customer Operations,Hyderabad,Associate,2024-10-29,,,
+E00830,Engineering,Pune,Specialist,2024-10-24,,,
+E00831,Engineering,Hyderabad,Associate,2024-10-25,,,
+E00832,Engineering,Remote,Specialist,2024-10-03,,,
+E00833,Engineering,Remote,Lead,2024-10-21,,,
+E00834,People,Bengaluru,Associate,2024-10-30,,,
+E00835,Sales,Remote,Associate,2024-10-09,,,
+E00836,Sales,Pune,Lead,2024-10-16,2025-08-23,Involuntary,Business restructuring
+E00837,Sales,Bengaluru,Specialist,2024-10-07,2025-06-05,Voluntary,Compensation
+E00838,Sales,Bengaluru,Specialist,2024-10-01,,,
+E00839,Sales,Hyderabad,Specialist,2024-10-21,,,
+E00840,Customer Operations,Hyderabad,Associate,2024-11-16,2025-09-25,Voluntary,Work-life balance
+E00841,Customer Operations,Pune,Specialist,2024-11-05,2025-02-15,Voluntary,Compensation
+E00842,Customer Operations,Pune,Associate,2024-11-10,,,
+E00843,Customer Operations,Pune,Specialist,2024-11-12,2025-05-08,Voluntary,Career move
+E00844,Customer Operations,Remote,Specialist,2024-11-02,2025-06-10,Voluntary,Work-life balance
+E00845,Customer Operations,Pune,Manager,2024-11-21,,,
+E00846,Customer Operations,Bengaluru,Associate,2024-11-01,,,
+E00847,Customer Operations,Bengaluru,Associate,2024-11-09,2025-01-29,Involuntary,Business restructuring
+E00848,Engineering,Hyderabad,Specialist,2024-11-02,,,
+E00849,Engineering,Hyderabad,Associate,2024-11-16,,,
+E00850,Engineering,Hyderabad,Associate,2024-11-15,,,
+E00851,Finance,Bengaluru,Associate,2024-11-22,2025-06-14,Involuntary,Performance
+E00852,People,Bengaluru,Associate,2024-11-02,,,
+E00853,Sales,Bengaluru,Lead,2024-11-30,,,
+E00854,Sales,Pune,Associate,2024-11-30,,,
+E00855,Sales,Bengaluru,Specialist,2024-11-25,,,
+E00856,Customer Operations,Remote,Specialist,2024-12-02,2025-04-05,Involuntary,Business restructuring
+E00857,Customer Operations,Bengaluru,Associate,2024-12-05,,,
+E00858,Customer Operations,Bengaluru,Specialist,2024-12-23,2025-02-01,Voluntary,Personal
+E00859,Customer Operations,Pune,Associate,2024-12-22,2025-03-17,Voluntary,Compensation
+E00860,Customer Operations,Remote,Specialist,2024-12-23,,,
+E00861,Customer Operations,Pune,Associate,2024-12-24,,,
+E00862,Engineering,Hyderabad,Associate,2024-12-09,,,
+E00863,Engineering,Hyderabad,Specialist,2024-12-30,,,
+E00864,Engineering,Bengaluru,Specialist,2024-12-06,,,
+E00865,Engineering,Bengaluru,Associate,2024-12-11,,,
+E00866,Finance,Hyderabad,Specialist,2024-12-29,,,
+E00867,Finance,Bengaluru,Lead,2024-12-21,2025-12-14,Voluntary,Personal
+E00868,Finance,Bengaluru,Associate,2024-12-06,,,
+E00869,People,Hyderabad,Lead,2024-12-29,,,
+E00870,People,Hyderabad,Specialist,2024-12-10,,,
+E00871,People,Hyderabad,Lead,2024-12-25,2025-11-19,Involuntary,Performance
+E00872,Sales,Bengaluru,Associate,2024-12-19,2025-07-08,Voluntary,Career move
+E00873,Sales,Bengaluru,Associate,2024-12-13,2025-07-23,Voluntary,Personal
+E00874,Sales,Bengaluru,Associate,2024-12-24,,,
+E00875,Sales,Bengaluru,Associate,2024-12-22,,,
+E00876,Sales,Remote,Specialist,2024-12-30,,,
+E00877,Customer Operations,Bengaluru,Associate,2025-01-01,,,
+E00878,Customer Operations,Remote,Associate,2025-01-31,,,
+E00879,Customer Operations,Hyderabad,Associate,2025-01-31,2025-03-25,Voluntary,Compensation
+E00880,Customer Operations,Pune,Associate,2025-01-31,,,
+E00881,Customer Operations,Hyderabad,Specialist,2025-01-23,2025-03-06,Voluntary,Personal
+E00882,Engineering,Bengaluru,Manager,2025-01-29,2025-11-29,Voluntary,Personal
+E00883,Engineering,Pune,Lead,2025-01-09,,,
+E00884,Engineering,Hyderabad,Associate,2025-01-02,,,
+E00885,Engineering,Hyderabad,Specialist,2025-01-19,,,
+E00886,Engineering,Bengaluru,Specialist,2025-01-05,2025-07-03,Voluntary,Compensation
+E00887,People,Hyderabad,Specialist,2025-01-26,,,
+E00888,People,Bengaluru,Associate,2025-01-10,,,
+E00889,Sales,Hyderabad,Manager,2025-01-14,2025-02-26,Voluntary,Career move
+E00890,Sales,Hyderabad,Lead,2025-01-31,,,
+E00891,Sales,Hyderabad,Lead,2025-01-22,,,
+E00892,Sales,Pune,Associate,2025-01-04,,,
+E00893,Customer Operations,Hyderabad,Specialist,2025-02-13,,,
+E00894,Customer Operations,Remote,Associate,2025-02-07,2025-10-20,Voluntary,Compensation
+E00895,Customer Operations,Bengaluru,Specialist,2025-02-14,2025-03-17,Involuntary,Business restructuring
+E00896,Customer Operations,Bengaluru,Associate,2025-02-13,,,
+E00897,Customer Operations,Bengaluru,Specialist,2025-02-22,,,
+E00898,Customer Operations,Hyderabad,Specialist,2025-02-07,2025-08-18,Voluntary,Career move
+E00899,Engineering,Remote,Specialist,2025-02-07,,,
+E00900,Engineering,Bengaluru,Lead,2025-02-26,,,
+E00901,Engineering,Remote,Lead,2025-02-18,,,
+E00902,Engineering,Bengaluru,Associate,2025-02-12,,,
+E00903,Engineering,Bengaluru,Specialist,2025-02-05,,,
+E00904,Engineering,Hyderabad,Lead,2025-02-15,2025-12-04,Voluntary,Compensation
+E00905,Finance,Hyderabad,Associate,2025-02-14,,,
+E00906,Finance,Remote,Specialist,2025-02-18,,,
+E00907,Finance,Bengaluru,Manager,2025-02-17,,,
+E00908,Sales,Bengaluru,Specialist,2025-02-07,,,
+E00909,Sales,Remote,Specialist,2025-02-09,,,
+E00910,Sales,Hyderabad,Associate,2025-02-25,,,
+E00911,Sales,Pune,Associate,2025-02-26,,,
+E00912,Sales,Bengaluru,Lead,2025-02-11,,,
+E00913,Sales,Pune,Specialist,2025-02-05,2025-06-22,Voluntary,Compensation
+E00914,Sales,Remote,Specialist,2025-02-20,2025-10-26,Voluntary,Personal
+E00915,Customer Operations,Bengaluru,Specialist,2025-03-12,,,
+E00916,Customer Operations,Bengaluru,Specialist,2025-03-26,2025-07-27,Voluntary,Compensation
+E00917,Customer Operations,Bengaluru,Associate,2025-03-04,2025-07-27,Voluntary,Work-life balance
+E00918,Customer Operations,Hyderabad,Specialist,2025-03-05,,,
+E00919,Customer Operations,Hyderabad,Associate,2025-03-13,2025-10-15,Voluntary,Career move
+E00920,Customer Operations,Hyderabad,Specialist,2025-03-26,,,
+E00921,Customer Operations,Bengaluru,Associate,2025-03-09,2025-09-08,Involuntary,Business restructuring
+E00922,Customer Operations,Pune,Associate,2025-03-29,2025-07-23,Voluntary,Personal
+E00923,Engineering,Bengaluru,Associate,2025-03-28,,,
+E00924,Engineering,Bengaluru,Specialist,2025-03-22,,,
+E00925,Engineering,Hyderabad,Specialist,2025-03-04,,,
+E00926,Engineering,Bengaluru,Lead,2025-03-21,,,
+E00927,Finance,Hyderabad,Specialist,2025-03-22,2025-11-08,Involuntary,Performance
+E00928,Sales,Remote,Associate,2025-03-17,,,
+E00929,Sales,Hyderabad,Specialist,2025-03-06,,,
+E00930,Sales,Bengaluru,Manager,2025-03-27,,,
+E00931,Sales,Hyderabad,Associate,2025-03-27,2025-10-27,Voluntary,Work-life balance
+E00932,Sales,Hyderabad,Associate,2025-03-14,,,
+E00933,Customer Operations,Remote,Associate,2025-04-07,,,
+E00934,Customer Operations,Hyderabad,Associate,2025-04-07,2025-06-04,Voluntary,Personal
+E00935,Customer Operations,Remote,Specialist,2025-04-22,,,
+E00936,Customer Operations,Pune,Associate,2025-04-14,,,
+E00937,Customer Operations,Remote,Associate,2025-04-11,2025-09-26,Voluntary,Compensation
+E00938,Customer Operations,Hyderabad,Specialist,2025-04-27,,,
+E00939,Customer Operations,Hyderabad,Associate,2025-04-25,,,
+E00940,Engineering,Remote,Specialist,2025-04-18,,,
+E00941,Engineering,Hyderabad,Lead,2025-04-11,2025-09-12,Voluntary,Compensation
+E00942,Engineering,Pune,Associate,2025-04-26,,,
+E00943,Engineering,Bengaluru,Associate,2025-04-10,2025-10-09,Voluntary,Personal
+E00944,Engineering,Remote,Associate,2025-04-02,,,
+E00945,Finance,Remote,Associate,2025-04-22,2025-08-09,Involuntary,Performance
+E00946,Finance,Pune,Manager,2025-04-09,,,
+E00947,People,Pune,Manager,2025-04-11,,,
+E00948,Sales,Hyderabad,Associate,2025-04-12,2025-05-27,Involuntary,Performance
+E00949,Sales,Bengaluru,Associate,2025-04-10,2025-06-16,Involuntary,Business restructuring
+E00950,Sales,Hyderabad,Specialist,2025-04-10,,,
+E00951,Sales,Hyderabad,Specialist,2025-04-28,,,
+E00952,Sales,Remote,Associate,2025-04-20,,,
+E00953,Sales,Remote,Specialist,2025-04-04,,,
+E00954,Customer Operations,Bengaluru,Associate,2025-05-19,2025-08-30,Voluntary,Career move
+E00955,Customer Operations,Pune,Specialist,2025-05-18,2025-08-30,Voluntary,Compensation
+E00956,Customer Operations,Bengaluru,Associate,2025-05-13,,,
+E00957,Customer Operations,Hyderabad,Specialist,2025-05-22,,,
+E00958,Customer Operations,Pune,Associate,2025-05-03,,,
+E00959,Customer Operations,Hyderabad,Specialist,2025-05-13,2025-10-11,Voluntary,Work-life balance
+E00960,Customer Operations,Pune,Associate,2025-05-30,,,
+E00961,Customer Operations,Pune,Associate,2025-05-16,2025-11-25,Voluntary,Personal
+E00962,Customer Operations,Bengaluru,Associate,2025-05-27,,,
+E00963,Engineering,Bengaluru,Specialist,2025-05-26,,,
+E00964,Engineering,Pune,Associate,2025-05-30,,,
+E00965,Engineering,Pune,Associate,2025-05-07,,,
+E00966,Engineering,Hyderabad,Lead,2025-05-05,,,
+E00967,Finance,Bengaluru,Specialist,2025-05-28,,,
+E00968,Finance,Remote,Lead,2025-05-02,,,
+E00969,Sales,Hyderabad,Associate,2025-05-25,,,
+E00970,Sales,Bengaluru,Specialist,2025-05-28,,,
+E00971,Sales,Remote,Associate,2025-05-30,,,
+E00972,Sales,Hyderabad,Manager,2025-05-02,,,
+E00973,Sales,Bengaluru,Associate,2025-05-13,2025-06-23,Voluntary,Work-life balance
+E00974,Customer Operations,Hyderabad,Associate,2025-06-08,2025-07-26,Voluntary,Compensation
+E00975,Customer Operations,Remote,Associate,2025-06-12,,,
+E00976,Customer Operations,Bengaluru,Specialist,2025-06-16,2025-08-04,Voluntary,Work-life balance
+E00977,Customer Operations,Bengaluru,Lead,2025-06-15,,,
+E00978,Customer Operations,Bengaluru,Associate,2025-06-10,,,
+E00979,Engineering,Pune,Associate,2025-06-22,,,
+E00980,Engineering,Bengaluru,Associate,2025-06-10,,,
+E00981,Engineering,Hyderabad,Lead,2025-06-08,2025-11-28,Voluntary,Work-life balance
+E00982,Engineering,Pune,Associate,2025-06-05,,,
+E00983,Engineering,Hyderabad,Associate,2025-06-14,,,
+E00984,Engineering,Pune,Lead,2025-06-02,,,
+E00985,Finance,Hyderabad,Associate,2025-06-04,,,
+E00986,Finance,Pune,Associate,2025-06-30,,,
+E00987,Finance,Hyderabad,Associate,2025-06-08,,,
+E00988,Sales,Bengaluru,Associate,2025-06-06,2025-09-03,Voluntary,Compensation
+E00989,Sales,Bengaluru,Lead,2025-06-01,,,
+E00990,Sales,Bengaluru,Associate,2025-06-22,,,
+E00991,Sales,Hyderabad,Specialist,2025-06-19,,,
+E00992,Sales,Pune,Specialist,2025-06-11,2025-07-03,Voluntary,Career move
+E00993,Customer Operations,Remote,Manager,2025-07-12,,,
+E00994,Customer Operations,Bengaluru,Associate,2025-07-26,,,
+E00995,Customer Operations,Remote,Associate,2025-07-11,,,
+E00996,Customer Operations,Bengaluru,Specialist,2025-07-16,2025-10-04,Voluntary,Career move
+E00997,Customer Operations,Pune,Specialist,2025-07-22,,,
+E00998,Customer Operations,Bengaluru,Specialist,2025-07-13,2025-11-06,Voluntary,Work-life balance
+E00999,Customer Operations,Bengaluru,Lead,2025-07-04,,,
+E01000,Customer Operations,Bengaluru,Associate,2025-07-21,,,
+E01001,Engineering,Bengaluru,Manager,2025-07-23,,,
+E01002,Engineering,Hyderabad,Associate,2025-07-14,,,
+E01003,Engineering,Remote,Associate,2025-07-20,,,
+E01004,Engineering,Hyderabad,Associate,2025-07-19,2025-08-12,Involuntary,Performance
+E01005,Engineering,Remote,Lead,2025-07-23,,,
+E01006,Engineering,Pune,Associate,2025-07-09,,,
+E01007,Finance,Pune,Associate,2025-07-04,,,
+E01008,People,Bengaluru,Lead,2025-07-12,,,
+E01009,Sales,Pune,Associate,2025-07-14,,,
+E01010,Sales,Bengaluru,Associate,2025-07-28,,,
+E01011,Sales,Bengaluru,Lead,2025-07-28,,,
+E01012,Sales,Bengaluru,Manager,2025-07-23,,,
+E01013,Sales,Hyderabad,Associate,2025-07-02,2025-11-06,Voluntary,Career move
+E01014,Customer Operations,Bengaluru,Associate,2025-08-02,2025-11-26,Voluntary,Work-life balance
+E01015,Customer Operations,Pune,Associate,2025-08-16,,,
+E01016,Customer Operations,Pune,Lead,2025-08-17,2025-09-29,Involuntary,Performance
+E01017,Customer Operations,Bengaluru,Associate,2025-08-07,,,
+E01018,Customer Operations,Hyderabad,Associate,2025-08-16,,,
+E01019,Customer Operations,Bengaluru,Manager,2025-08-12,,,
+E01020,Customer Operations,Hyderabad,Manager,2025-08-18,2025-10-17,Voluntary,Personal
+E01021,Engineering,Bengaluru,Associate,2025-08-18,,,
+E01022,Engineering,Remote,Specialist,2025-08-03,,,
+E01023,Engineering,Pune,Associate,2025-08-26,,,
+E01024,Engineering,Pune,Specialist,2025-08-23,,,
+E01025,Engineering,Pune,Specialist,2025-08-09,,,
+E01026,Engineering,Bengaluru,Associate,2025-08-11,,,
+E01027,Engineering,Hyderabad,Manager,2025-08-05,,,
+E01028,Finance,Remote,Associate,2025-08-23,,,
+E01029,Sales,Hyderabad,Associate,2025-08-17,,,
+E01030,Sales,Hyderabad,Manager,2025-08-20,,,
+E01031,Sales,Bengaluru,Specialist,2025-08-12,2025-12-08,Voluntary,Work-life balance
+E01032,Sales,Bengaluru,Specialist,2025-08-24,,,
+E01033,Sales,Remote,Specialist,2025-08-22,,,
+E01034,Sales,Hyderabad,Manager,2025-08-06,,,
+E01035,Sales,Hyderabad,Associate,2025-08-13,,,
+E01036,Customer Operations,Pune,Associate,2025-09-23,,,
+E01037,Customer Operations,Bengaluru,Specialist,2025-09-13,,,
+E01038,Customer Operations,Bengaluru,Associate,2025-09-27,,,
+E01039,Customer Operations,Bengaluru,Associate,2025-09-06,,,
+E01040,Customer Operations,Hyderabad,Associate,2025-09-27,,,
+E01041,Engineering,Bengaluru,Specialist,2025-09-10,2025-11-18,Voluntary,Compensation
+E01042,Engineering,Remote,Associate,2025-09-29,2025-12-16,Voluntary,Compensation
+E01043,Engineering,Bengaluru,Specialist,2025-09-08,,,
+E01044,Engineering,Bengaluru,Specialist,2025-09-21,,,
+E01045,Finance,Remote,Specialist,2025-09-10,,,
+E01046,Finance,Hyderabad,Associate,2025-09-20,,,
+E01047,Finance,Hyderabad,Specialist,2025-09-16,,,
+E01048,Finance,Bengaluru,Manager,2025-09-14,,,
+E01049,Sales,Bengaluru,Specialist,2025-09-19,,,
+E01050,Sales,Hyderabad,Specialist,2025-09-18,,,
+E01051,Sales,Hyderabad,Specialist,2025-09-15,,,
+E01052,Sales,Bengaluru,Specialist,2025-09-09,,,
+E01053,Sales,Bengaluru,Associate,2025-09-28,,,
+E01054,Customer Operations,Bengaluru,Associate,2025-10-31,,,
+E01055,Customer Operations,Hyderabad,Specialist,2025-10-14,,,
+E01056,Customer Operations,Hyderabad,Manager,2025-10-01,,,
+E01057,Customer Operations,Pune,Specialist,2025-10-07,,,
+E01058,Customer Operations,Pune,Lead,2025-10-31,,,
+E01059,Customer Operations,Remote,Associate,2025-10-12,,,
+E01060,Customer Operations,Pune,Associate,2025-10-07,,,
+E01061,Customer Operations,Hyderabad,Specialist,2025-10-01,2025-12-10,Voluntary,Work-life balance
+E01062,Engineering,Hyderabad,Specialist,2025-10-26,,,
+E01063,Engineering,Bengaluru,Specialist,2025-10-13,,,
+E01064,Engineering,Hyderabad,Specialist,2025-10-20,,,
+E01065,Engineering,Pune,Specialist,2025-10-19,,,
+E01066,Sales,Bengaluru,Associate,2025-10-04,,,
+E01067,Sales,Remote,Lead,2025-10-19,,,
+E01068,Sales,Bengaluru,Specialist,2025-10-13,,,
+E01069,Sales,Pune,Associate,2025-10-05,2025-12-24,Involuntary,Business restructuring
+E01070,Sales,Hyderabad,Specialist,2025-10-16,,,
+E01071,Customer Operations,Remote,Associate,2025-11-20,,,
+E01072,Customer Operations,Hyderabad,Associate,2025-11-05,,,
+E01073,Customer Operations,Hyderabad,Specialist,2025-11-23,,,
+E01074,Customer Operations,Pune,Associate,2025-11-08,,,
+E01075,Customer Operations,Remote,Associate,2025-11-14,2025-12-27,Voluntary,Work-life balance
+E01076,Customer Operations,Hyderabad,Lead,2025-11-11,,,
+E01077,Customer Operations,Remote,Associate,2025-11-21,,,
+E01078,Engineering,Remote,Specialist,2025-11-29,,,
+E01079,Engineering,Bengaluru,Associate,2025-11-29,,,
+E01080,Engineering,Pune,Associate,2025-11-26,,,
+E01081,Finance,Hyderabad,Specialist,2025-11-19,,,
+E01082,Finance,Remote,Associate,2025-11-18,,,
+E01083,Finance,Hyderabad,Associate,2025-11-05,,,
+E01084,People,Hyderabad,Specialist,2025-11-04,,,
+E01085,People,Hyderabad,Associate,2025-11-28,,,
+E01086,People,Hyderabad,Specialist,2025-11-04,,,
+E01087,Sales,Bengaluru,Associate,2025-11-04,,,
+E01088,Sales,Bengaluru,Associate,2025-11-08,,,
+E01089,Sales,Bengaluru,Lead,2025-11-28,,,
+E01090,Sales,Bengaluru,Associate,2025-11-15,,,
+E01091,Customer Operations,Hyderabad,Associate,2025-12-13,,,
+E01092,Customer Operations,Pune,Specialist,2025-12-20,,,
+E01093,Customer Operations,Bengaluru,Associate,2025-12-12,,,
+E01094,Customer Operations,Pune,Specialist,2025-12-18,,,
+E01095,Customer Operations,Hyderabad,Lead,2025-12-26,,,
+E01096,Customer Operations,Hyderabad,Specialist,2025-12-15,,,
+E01097,Customer Operations,Bengaluru,Associate,2025-12-20,,,
+E01098,Engineering,Hyderabad,Associate,2025-12-22,,,
+E01099,Engineering,Bengaluru,Specialist,2025-12-21,,,
+E01100,Engineering,Hyderabad,Specialist,2025-12-02,,,
+E01101,Engineering,Pune,Associate,2025-12-29,,,
+E01102,Engineering,Hyderabad,Associate,2025-12-10,,,
+E01103,Engineering,Hyderabad,Associate,2025-12-18,,,
+E01104,Finance,Remote,Specialist,2025-12-20,,,
+E01105,Sales,Pune,Associate,2025-12-03,,,
+E01106,Sales,Bengaluru,Associate,2025-12-07,,,
+E01107,Sales,Pune,Specialist,2025-12-06,,,
+E01108,Sales,Hyderabad,Associate,2025-12-02,,,
