@@ -18,6 +18,12 @@ header h1{margin:0 0 6px;font-weight:650;font-size:clamp(24px,4vw,34px)} header 
 .table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px;white-space:nowrap}th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left}th{font-size:11px;letter-spacing:.06em;color:var(--muted);text-transform:uppercase;background:#f6f8f9}.focused td{font-weight:650;background:#e9f7f6}.guide{margin-top:15px;display:grid;grid-template-columns:1fr 1fr;gap:15px}.guide article{background:#dceceb;border-left:4px solid var(--accent);padding:13px 16px;border-radius:6px}.guide article h3{margin:0 0 4px;font-size:14px}.guide article p{margin:0;line-height:1.6;font-size:13px}footer{color:var(--muted);font-size:12px;line-height:1.6;padding:18px 0}
 @media(max-width:850px){.grid,.guide{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}header{align-items:flex-start}.tag{white-space:normal}.shell{padding:15px}}
 @media(max-width:480px){header{display:block} .tag{display:inline-block;margin-top:12px}.card,.panel{padding:12px}.bar-row{grid-template-columns:112px 1fr 55px;font-size:11px}.kpi-value{font-size:25px}}
+
+/* Executive briefing: readable hierarchy, accessible contrast and responsive report layout. */
+body{font-size:15px;background:#e9eef3}.shell{max-width:1400px;padding:32px}.card,.panel{border-radius:10px;padding:23px}header{border-radius:10px;background:#102f3e}.kpi-value{font-size:38px;font-weight:750}.kpi-label{font-size:13px;color:#3f5964}.kpi-note{font-size:13px}.card:first-child{border-top:4px solid var(--accent)}.card:last-child{border-top:4px solid var(--accent2)}
+.briefing{margin:18px 0;padding:20px 24px;background:#fff8e8;border:1px solid #eddaae;border-left:5px solid #ba7b2a;border-radius:8px;display:grid;grid-template-columns:1.6fr 1fr;gap:24px}.briefing h2{font-size:14px;margin:0 0 8px;color:#71521f;text-transform:uppercase;letter-spacing:.09em}.briefing p{font-size:16px;line-height:1.55;margin:0}.briefing .bridge{font-variant-numeric:tabular-nums;font-weight:750;color:var(--ink)}.briefing small{display:block;color:var(--muted);font-size:12px;margin-top:6px}.cohort-kpi{font-size:32px;font-weight:750;color:#096b72;margin-top:12px}.cohort-detail{line-height:1.65;color:#354c53}.chart text{font-size:12px}
+@media(max-width:850px){.shell{padding:15px}.briefing{grid-template-columns:1fr;gap:15px}.card,.panel{padding:16px}.kpi-value{font-size:32px}}
+@media(max-width:480px){.shell{padding:10px}.cards{gap:8px}.card,.panel{padding:12px}.briefing{padding:15px}.kpi-value{font-size:25px}}
 </style>
 </head>
 <body>
@@ -31,15 +37,20 @@ header h1{margin:0 0 6px;font-weight:650;font-size:clamp(24px,4vw,34px)} header 
 <div class="card"><div class="kpi-label">Hires · selected month</div><div class="kpi-value" id="hires"></div><div class="kpi-note" id="hire-note"></div></div>
 <div class="card"><div class="kpi-label">Exits · selected month</div><div class="kpi-value" id="exits"></div><div class="kpi-note" id="exit-note"></div></div>
 <div class="card"><div class="kpi-label">Rolling 12-month exit rate</div><div class="kpi-value" id="annual"></div><div class="kpi-note" id="annual-note"></div></div></section>
+<section class="briefing" aria-live="polite">
+<div><h2>Executive finding</h2><p id="insight"></p></div>
+<div><h2>HRIS headcount reconciliation</h2><p class="bridge" id="bridge"></p><small>Opening + hires − exits = closing</small></div>
+</section>
 <section class="grid">
 <div class="panel"><h2>Monthly headcount movement</h2><p id="trend-period"></p><div class="chart" id="trend" role="img" aria-label="Closing headcount trend"></div></div>
 <div class="panel"><h2>Hires vs. exits</h2><p>Monthly flows over the same reporting window.</p><div class="chart" id="flow" role="img" aria-label="Monthly hires and exits chart"></div><div class="legend"><span><i class="dot hires"></i>Hires</span><span><i class="dot exits"></i>Exits</span></div></div>
 <div class="panel"><h2>Exit reasons</h2><p id="reason-period"></p><div class="bars" id="reasons"></div></div>
 <div class="panel"><h2>Voluntary and early-tenure exits</h2><p id="mix-period"></p><div class="bars" id="mix"></div><p>Early tenure is less than 365 days at exit; categories can overlap.</p></div>
+<div class="panel full"><h2>90-day onboarding outcome</h2><p>Only hires from the visible reporting window with a complete 90-day observation period are eligible. This avoids counting recent hires as retained simply because they have not had enough time to exit.</p><div class="cohort-kpi" id="cohort-rate"></div><div class="cohort-detail" id="cohort-detail"></div></div>
 <div class="panel full"><h2>Department comparison</h2><p>All departments shown for the selected month. Rates are rolling 12 months, not annualized monthly percentages.</p><div class="table-wrap"><table><thead><tr><th>Department</th><th>Opening</th><th>Hires</th><th>Exits</th><th>Closing</th><th>Monthly rate</th><th>12-month rate</th></tr></thead><tbody id="comparison"></tbody></table></div></div>
 </section>
 <section class="guide" aria-live="polite">
-<article><h3>What to investigate</h3><p id="insight"></p></article>
+<article><h3>Operational review</h3><p>Validate effective dates and employee episodes with HRIS. Review team-level trends alongside onboarding and exit-interview data; prioritize investigation, not individual decisions.</p></article>
 <article><h3>Interpretation</h3><p>All employees and exit reasons are simulated. Rates use mean monthly opening and closing headcount; short rolling windows are suppressed. These patterns are starting points, not evidence of causal effects or individual employee risk.</p></article>
 </section>
 <footer>Definitions: closing headcount = people employed at month-end; a termination removes the person on the recorded termination date. Rolling exit rate = trailing 12-month exits ÷ average monthly headcount over that period. Rates are descriptive, not forecasts. No real employee or employer data is used.</footer>
@@ -47,7 +58,7 @@ header h1{margin:0 0 6px;font-weight:650;font-size:clamp(24px,4vw,34px)} header 
 <script id="data" type="application/json">__WORKFORCE_JSON__</script>
 <script>
 "use strict";
-const {metrics,reasons}=JSON.parse(document.getElementById("data").textContent);
+const {metrics,reasons,cohorts}=JSON.parse(document.getElementById("data").textContent);
 const $=id=>document.getElementById(id);
 const months=[...new Set(metrics.map(r=>r.month_start))].sort();
 const departments=[...new Set(metrics.map(r=>r.department))].sort();
@@ -108,6 +119,10 @@ function render(){
   const windowStart=months[Math.max(0,idx-11)];
   const series=metrics.filter(r=>r.department===dept&&r.month_start>=windowStart&&r.month_start<=chosen);
   const cur=series.at(-1);
+  set("bridge",num(cur.opening_hc)+" + "+num(cur.hires)+" − "+num(cur.exits)+" = "+num(cur.closing_hc));
+  const cohort=cohorts.find(r=>r.month_start===chosen&&r.department===dept);
+  set("cohort-rate",pct(cohort.exit_90d_pct));
+  set("cohort-detail",cohort.eligible_hires?num(cohort.early_exits)+" early departures among "+num(cohort.eligible_hires)+" eligible hires · hire cohort departure rate through day 90.":"No fully observed hire cohorts in this window.");
   set("hc",num(cur.closing_hc));set("hc-note",signed(cur.closing_hc-cur.opening_hc)+" since prior month");
   set("hires",num(cur.hires));set("hire-note","Opening headcount: "+num(cur.opening_hc));
   set("exits",num(cur.exits));set("exit-note",num(cur.voluntary_exits)+" voluntary · "+pct(cur.monthly_exit_pct)+" exit rate");
