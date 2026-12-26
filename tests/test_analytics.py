@@ -70,5 +70,28 @@ class WorkforceTests(unittest.TestCase):
         company_exits = sum(r["exits"] for r in rows if r["department"] == "All departments")
         self.assertEqual(company_exits, sum(r["exits"] for r in reasons))
 
+
+    def test_onboarding_cohort_excludes_incomplete_follow_up_and_counts_day_90(self):
+        records = [
+            episode("E1", "2025-01-01", "2025-04-01", "Voluntary", "Personal"),
+            episode("E2", "2025-01-01", "2025-04-02", "Voluntary", "Personal"),
+            episode("E3", "2025-12-01", "2025-12-20", "Voluntary", "Personal"),
+            episode("E4", "2024-12-01"),  # Prior window: excluded.
+        ]
+        with load_db(records) as conn:
+            result = query(conn, "onboarding_cohorts.sql")
+        dec = next(r for r in result if r["department"] == "All departments" and r["month_start"] == "2025-12-01")
+        self.assertEqual((dec["eligible_hires"], dec["early_exits"], dec["exit_90d_pct"]), (2, 1, 50.0))
+        jan = next(r for r in result if r["department"] == "All departments" and r["month_start"] == "2024-01-01")
+        self.assertIsNone(jan["exit_90d_pct"])
+
+    def test_onboarding_cohort_reconciles_department_counts(self):
+        with load_db(simulate()) as conn:
+            result = query(conn, "onboarding_cohorts.sql")
+        for company in (r for r in result if r["department"] == "All departments"):
+            peers = [r for r in result if r["month_start"] == company["month_start"] and r["department"] != "All departments"]
+            self.assertEqual(company["eligible_hires"], sum(r["eligible_hires"] for r in peers))
+            self.assertEqual(company["early_exits"], sum(r["early_exits"] for r in peers))
+
 if __name__ == "__main__":
     unittest.main()

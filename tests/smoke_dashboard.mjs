@@ -22,14 +22,18 @@ assert.equal(elements.month.children.length,24);
 assert.equal(elements.dept.children.length,6);
 assert.equal(elements.hc.textContent,"774");
 assert.equal(elements.annual.textContent,"24.8%");
+assert.equal(elements["cohort-rate"].textContent,"10.6%");
+assert.match(elements.bridge.textContent,/773 \+ 18 − 17 = 774/);
 assert.match(elements.trend.innerHTML,/<svg/);
 assert.match(elements.comparison.innerHTML,/Customer Operations/);
 assert.match(elements.insight.textContent,/Customer Operations/);
 elements.dept.value="Customer Operations";elements.dept.handlers.change();
 assert.equal(elements.hc.textContent,"198");
 assert.equal(elements.annual.textContent,"47.5%");
+assert.equal(elements["cohort-rate"].textContent,"16.1%");
 elements.month.value="2024-01-01";elements.month.handlers.change();
 assert.equal(elements.annual.textContent,"—");
+assert.equal(elements["cohort-rate"].textContent,"—");
 assert.match(elements["annual-note"].textContent,/12 full months/);
 for(const period of elements.month.children){
   elements.month.value=period.value;
