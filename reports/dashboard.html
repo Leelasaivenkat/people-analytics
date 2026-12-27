@@ -5,33 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Workforce Analytics | People Operations</title>
 <style>
-:root { --surface:#fff; --bg:#edf2f5; --ink:#142c36; --muted:#59717a; --accent:#096b72; --accent2:#b84545; --line:#dce5e9; font-family: system-ui, sans-serif; color:var(--ink); }
-*{box-sizing:border-box}body{margin:0;background:var(--bg);font-size:14px}.shell{max-width:1250px;margin:auto;padding:28px}
-header{padding:25px 27px;background:#153b47;color:#fff;border-radius:16px;display:flex;justify-content:space-between;gap:25px;align-items:center}
-header h1{margin:0 0 6px;font-weight:650;font-size:clamp(24px,4vw,34px)} header p{margin:0;color:#c6dee3;line-height:1.5}.brand{font-size:11px;letter-spacing:.16em;font-weight:700;text-transform:uppercase;color:#a9d9d9} .tag{font-size:12px;line-height:1.4;padding:8px 14px;background:#315864;border:1px solid #628c95;border-radius:8px;text-align:center;white-space:nowrap}
-.filters{display:flex;gap:14px;align-items:center;flex-wrap:wrap;padding:18px 0}.filters label{font-weight:600;color:var(--muted)} select{border:1px solid #c3d4db;border-radius:7px;background:white;padding:9px 32px 9px 12px;margin-left:8px;max-width:100%;font:inherit;color:var(--ink)} select:focus{outline:3px solid #83ceca}
-.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.card,.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;box-shadow:0 2px 4px #243d4807}
-.kpi-label{font-size:12px;font-weight:600;color:var(--muted)}.kpi-value{font-size:30px;font-weight:650;letter-spacing:-1px;margin:6px 0 2px}.kpi-note{font-size:12px;color:var(--muted);line-height:1.4}
-.grid{display:grid;grid-template-columns:1.25fr 1fr;gap:15px;margin-top:15px}.panel h2{margin:0 0 4px;font-size:18px}.panel p{margin:5px 0 15px;line-height:1.45;color:var(--muted)}
-.full{grid-column:1/-1}.chart{min-height:220px}.chart svg{display:block;width:100%;height:auto}.chart text{font-family:inherit;fill:#59717a;font-size:11px}.legend{display:flex;gap:16px;font-size:12px;color:var(--muted);flex-wrap:wrap}.dot{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px}.dot.hires{background:var(--accent)}.dot.exits{background:var(--accent2)}
-.bars{display:grid;gap:12px;margin-top:14px}.bar-row{display:grid;grid-template-columns:minmax(125px,180px) 1fr 70px;align-items:center;gap:10px;font-size:13px}.track{height:15px;background:#f0f5f6;border-radius:4px;overflow:hidden}.fill{height:100%;background:var(--accent);border-radius:4px}.bar-value{text-align:right;font-variant-numeric:tabular-nums;font-weight:650}
-.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px;white-space:nowrap}th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left}th{font-size:11px;letter-spacing:.06em;color:var(--muted);text-transform:uppercase;background:#f6f8f9}.focused td{font-weight:650;background:#e9f7f6}.guide{margin-top:15px;display:grid;grid-template-columns:1fr 1fr;gap:15px}.guide article{background:#dceceb;border-left:4px solid var(--accent);padding:13px 16px;border-radius:6px}.guide article h3{margin:0 0 4px;font-size:14px}.guide article p{margin:0;line-height:1.6;font-size:13px}footer{color:var(--muted);font-size:12px;line-height:1.6;padding:18px 0}
-@media(max-width:850px){.grid,.guide{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}header{align-items:flex-start}.tag{white-space:normal}.shell{padding:15px}}
-@media(max-width:480px){header{display:block} .tag{display:inline-block;margin-top:12px}.card,.panel{padding:12px}.bar-row{grid-template-columns:112px 1fr 55px;font-size:11px}.kpi-value{font-size:25px}}
-
-/* Executive briefing: readable hierarchy, accessible contrast and responsive report layout. */
-body{font-size:15px;background:#e9eef3}.shell{max-width:1400px;padding:32px}.card,.panel{border-radius:10px;padding:23px}header{border-radius:10px;background:#102f3e}.kpi-value{font-size:38px;font-weight:750}.kpi-label{font-size:13px;color:#3f5964}.kpi-note{font-size:13px}.card:first-child{border-top:4px solid var(--accent)}.card:last-child{border-top:4px solid var(--accent2)}
-.briefing{margin:18px 0;padding:20px 24px;background:#fff8e8;border:1px solid #eddaae;border-left:5px solid #ba7b2a;border-radius:8px;display:grid;grid-template-columns:1.6fr 1fr;gap:24px}.briefing h2{font-size:14px;margin:0 0 8px;color:#71521f;text-transform:uppercase;letter-spacing:.09em}.briefing p{font-size:16px;line-height:1.55;margin:0}.briefing .bridge{font-variant-numeric:tabular-nums;font-weight:750;color:var(--ink)}.briefing small{display:block;color:var(--muted);font-size:12px;margin-top:6px}.cohort-kpi{font-size:32px;font-weight:750;color:#096b72;margin-top:12px}.cohort-detail{line-height:1.65;color:#354c53}.chart text{font-size:12px}
-@media(max-width:850px){.shell{padding:15px}.briefing{grid-template-columns:1fr;gap:15px}.card,.panel{padding:16px}.kpi-value{font-size:32px}}
-@media(max-width:480px){.shell{padding:10px}.cards{gap:8px}.card,.panel{padding:12px}.briefing{padding:15px}.kpi-value{font-size:25px}}
+:root{color-scheme:light;--ink:#162d35;--muted:#52666f;--line:#dce5e6;--accent:#10746a;--warning:#a3442a;--bg:#f1f5f4;--surface:#fff;font-family:system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.5}.shell{max-width:1400px;margin:auto;padding:34px 40px}header{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;border-bottom:1px solid #c8d7d7;padding:0 0 20px}h1,h2,h3,p{margin:0}h1{font-size:clamp(29px,4vw,44px);line-height:1.12;letter-spacing:-1.7px;margin:7px 0 8px}.brand,.eyebrow{font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:800;color:var(--accent)}header p{color:var(--muted);max-width:640px}.tag{border:1px solid #b9ccc9;border-radius:8px;padding:10px 14px;font-size:12px;font-weight:650;background:#e5efed;text-align:right}
+.filters{display:flex;gap:18px;flex-wrap:wrap;align-items:center;padding:22px 0}.filters label{font-size:12px;font-weight:750;color:var(--muted)}select{border:1px solid #aebfbe;border-radius:6px;background:white;padding:9px 32px 9px 12px;margin-left:8px;font:inherit;font-size:14px;color:var(--ink)}select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #14877d;outline-offset:3px}.scope{margin-left:auto;font-size:12px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.card,.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px;min-width:0}.card{border-top:3px solid #a8c4c1}.card:last-child{border-top-color:var(--warning)}.kpi-label{font-size:13px;color:var(--muted);font-weight:700}.kpi-value{font-size:clamp(28px,3.4vw,42px);line-height:1.2;font-weight:770;letter-spacing:-1.5px;margin:9px 0 4px;font-variant-numeric:tabular-nums}.kpi-note{font-size:12px;color:var(--muted)}
+.briefing{margin:16px 0;display:grid;grid-template-columns:1.6fr 1fr;gap:24px;padding:23px 27px;background:#133d3b;color:#fff;border-radius:12px}.briefing h2{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#a9ded5;margin-bottom:8px}.briefing p{font-size:18px;line-height:1.5;max-width:700px}.briefing .bridge{font-weight:760;font-variant-numeric:tabular-nums;font-size:22px}.briefing small{display:block;color:#c5e5df;margin-top:5px}.briefing .bridge-side{border-left:1px solid #47716f;padding-left:25px}
+.grid{display:grid;grid-template-columns:1.16fr 1fr;gap:15px;margin-top:15px}.panel h2{font-size:19px;letter-spacing:-.3px;margin:3px 0}.panel p{font-size:13px;color:var(--muted);margin:5px 0 14px}.full{grid-column:1/-1}.chart svg{display:block;width:100%;height:auto}.chart text{font-family:inherit;fill:#52666f;font-size:12px}.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted)}.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}.dot.hires{background:#096b72}.dot.exits{background:#b84545}.bars{display:grid;gap:13px}.bar-row{display:grid;grid-template-columns:minmax(100px,145px) 1fr 75px;align-items:center;gap:10px;font-size:13px}.track{height:12px;background:#e5eeed;border-radius:4px;position:relative}.fill{height:100%;background:var(--accent);border-radius:4px}.bar-value{text-align:right;font-weight:750;font-variant-numeric:tabular-nums}.ranking .bar-row{grid-template-columns:minmax(120px,155px) 1fr 80px}.ref{position:absolute;top:-3px;bottom:-3px;border-left:2px dashed #263e42}.exception{background:var(--warning)}.ranking .selected{font-weight:800}.note{font-size:12px;color:var(--muted);margin-top:12px}
+.cohort-kpi{font-size:36px;letter-spacing:-1px;font-weight:780;color:var(--accent);line-height:1.2}.cohort-detail{font-size:13px;margin:5px 0 16px;color:var(--muted)}.cohort-layout{display:grid;grid-template-columns:.8fr 1fr;gap:24px;align-items:start}.cohort-trend{border-left:1px solid var(--line);padding-left:20px}
+.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px;white-space:nowrap}th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}th:first-child,td:first-child{text-align:left}th{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);background:#eef4f3}.focused td{background:#e5f1ed;font-weight:720}.guide{margin-top:15px;display:grid;grid-template-columns:1fr 1fr;gap:15px}.guide article{border-left:3px solid var(--accent);padding:12px 16px;background:#e4efec}.guide h3{font-size:14px;margin-bottom:4px}.guide p,footer{font-size:12px;color:var(--muted)}footer{padding:20px 0}.data-detail{margin-top:12px;color:var(--muted);font-size:12px}summary{cursor:pointer;font-weight:650}
+@media(max-width:850px){.shell{padding:20px}.grid,.guide,.briefing,.cohort-layout{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.briefing .bridge-side,.cohort-trend{border:0;padding:0}.scope{margin-left:0}.panel,.card{padding:17px}}
+@media(max-width:480px){.shell{padding:12px}header{display:block}.tag{display:inline-block;margin-top:12px;text-align:left}.filters{gap:8px;align-items:stretch;flex-direction:column}.filters label{display:flex;align-items:center;justify-content:space-between;gap:5px}select{max-width:63%;margin:0}.cards{gap:8px}.card,.panel{padding:12px}.briefing{padding:16px}.briefing p{font-size:15px}.bar-row,.ranking .bar-row{grid-template-columns:minmax(95px,120px) 1fr 55px;gap:6px;font-size:11px}}
 </style>
 </head>
 <body>
 <main class="shell">
-<header><div><div class="brand">People operations · analytical case study</div><h1>Workforce movement &amp; retention</h1><p>Monthly hiring, exits and headcount — find where to investigate workforce changes.</p></div><div class="tag">Synthetic demonstration<br>Jan 2024 – Dec 2025</div></header>
+<header><div><div class="brand">People intelligence / Workforce review</div><h1>Workforce movement &amp; retention</h1><p>Where should HR investigate retention, onboarding and workforce movement?</p></div><div class="tag">SYNTHETIC CASE STUDY<br>Jan 2024 – Dec 2025</div></header>
 <section class="filters" aria-label="Dashboard filters">
 <label>Reporting month <select id="month" aria-label="Reporting month"></select></label>
-<label>Department <select id="dept" aria-label="Department"></select></label>
+<label>Department <select id="dept" aria-label="Department"></select></label><span class="scope" id="scope"></span>
 </section>
 <section class="cards" aria-live="polite"><div class="card"><div class="kpi-label">Closing headcount</div><div class="kpi-value" id="hc"></div><div class="kpi-note" id="hc-note"></div></div>
 <div class="card"><div class="kpi-label">Hires · selected month</div><div class="kpi-value" id="hires"></div><div class="kpi-note" id="hire-note"></div></div>
@@ -39,15 +30,18 @@ body{font-size:15px;background:#e9eef3}.shell{max-width:1400px;padding:32px}.car
 <div class="card"><div class="kpi-label">Rolling 12-month exit rate</div><div class="kpi-value" id="annual"></div><div class="kpi-note" id="annual-note"></div></div></section>
 <section class="briefing" aria-live="polite">
 <div><h2>Executive finding</h2><p id="insight"></p></div>
-<div><h2>HRIS headcount reconciliation</h2><p class="bridge" id="bridge"></p><small>Opening + hires − exits = closing</small></div>
+<div class="bridge-side"><h2>HRIS headcount reconciliation</h2><p class="bridge" id="bridge"></p><small>Opening + hires − exits = closing</small></div>
 </section>
 <section class="grid">
-<div class="panel"><h2>Monthly headcount movement</h2><p id="trend-period"></p><div class="chart" id="trend" role="img" aria-label="Closing headcount trend"></div></div>
-<div class="panel"><h2>Hires vs. exits</h2><p>Monthly flows over the same reporting window.</p><div class="chart" id="flow" role="img" aria-label="Monthly hires and exits chart"></div><div class="legend"><span><i class="dot hires"></i>Hires</span><span><i class="dot exits"></i>Exits</span></div></div>
-<div class="panel"><h2>Exit reasons</h2><p id="reason-period"></p><div class="bars" id="reasons"></div></div>
-<div class="panel"><h2>Voluntary and early-tenure exits</h2><p id="mix-period"></p><div class="bars" id="mix"></div><p>Early tenure is less than 365 days at exit; categories can overlap.</p></div>
-<div class="panel full"><h2>90-day onboarding outcome</h2><p>Only hires from the visible reporting window with a complete 90-day observation period are eligible. This avoids counting recent hires as retained simply because they have not had enough time to exit.</p><div class="cohort-kpi" id="cohort-rate"></div><div class="cohort-detail" id="cohort-detail"></div></div>
-<div class="panel full"><h2>Department comparison</h2><p>All departments shown for the selected month. Rates are rolling 12 months, not annualized monthly percentages.</p><div class="table-wrap"><table><thead><tr><th>Department</th><th>Opening</th><th>Hires</th><th>Exits</th><th>Closing</th><th>Monthly rate</th><th>12-month rate</th></tr></thead><tbody id="comparison"></tbody></table></div></div>
+<div class="panel ranking"><div class="eyebrow">01 / Identify pressure</div><h2>Retention pressure by department</h2><p id="rank-description"></p><div class="bars" id="rank"></div><div class="note" id="rank-note"></div></div>
+<div class="panel"><div class="eyebrow">02 / Check onboarding</div><h2>90-day onboarding outcome</h2><p>Only eligible hires with a complete 90-day observation period; day 90 is included.</p><div class="cohort-layout"><div><div class="cohort-kpi" id="cohort-rate"></div><div class="cohort-detail" id="cohort-detail"></div><div class="bars" id="cohort-compare"></div></div><div class="cohort-trend"><h3>Rolling cohort trend</h3><div class="chart" id="cohort-trend" role="img" aria-label="Rolling 90-day cohort departure trend"></div></div></div></div>
+<div class="panel"><div class="eyebrow">03 / Confirm movement</div><h2>Monthly headcount movement</h2><p id="trend-period"></p><div class="chart" id="trend" role="img" aria-label="Closing headcount trend"></div></div>
+<div class="panel"><div class="eyebrow">04 / Compare inflows and outflows</div><h2>Hires vs. exits</h2><p>Monthly flows over the same reporting window.</p><div class="chart" id="flow" role="img" aria-label="Monthly hires and exits chart"></div><div class="legend"><span><i class="dot hires"></i>Hires</span><span><i class="dot exits"></i>Exits</span></div></div>
+<div class="panel"><div class="eyebrow">05 / Investigate causes</div><h2>Exit reasons</h2><p id="reason-period"></p><div class="bars" id="reasons"></div></div>
+<div class="panel"><div class="eyebrow">06 / Understand mix</div><h2>Voluntary and early-tenure exits</h2><p id="mix-period"></p><div class="bars" id="mix"></div><p>Early tenure is less than 365 days at exit; categories can overlap.</p></div>
+
+<div class="panel full"><div class="eyebrow">07 / Audit the numbers</div><h2>Department comparison</h2><p>All departments shown for the selected month. Rates are rolling 12 months, not annualized monthly percentages.</p><div class="table-wrap"><table><thead><tr><th>Department</th><th>Opening</th><th>Hires</th><th>Exits</th><th>Closing</th><th>Monthly rate</th><th>12-month rate</th><th>90-day departures</th><th>Eligible hires</th></tr></thead><tbody id="comparison"></tbody></table></div></div>
+<div class="panel full"><details class="data-detail"><summary>Show exact monthly movement and cohort values</summary><div class="table-wrap"><table><thead><tr><th>Month</th><th>Closing</th><th>Hires</th><th>Exits</th><th>90-day departures</th><th>Eligible hires</th><th>90-day rate</th></tr></thead><tbody id="series-table"></tbody></table></div></details></div>
 </section>
 <section class="guide" aria-live="polite">
 <article><h3>Operational review</h3><p>Validate effective dates and employee episodes with HRIS. Review team-level trends alongside onboarding and exit-interview data; prioritize investigation, not individual decisions.</p></article>
@@ -113,14 +107,46 @@ function barRows(rows,display=v=>num(v),scale=null){
   if(!rows.length)return '<p>No exits recorded in this window.</p>';
   return rows.map(([label,value])=>'<div class="bar-row"><span>'+label+'</span><div class="track"><div class="fill" style="width:'+100*value/max+'%"></div></div><span class="bar-value">'+display(value)+'</span></div>').join("");
 }
+function rateTrend(rows){
+  const observed=rows.filter(r=>r.exit_90d_pct!=null);
+  if(!observed.length)return '<p>No fully observed cohort yet.</p>';
+  const max=Math.max(10,Math.ceil(Math.max(...observed.map(r=>r.exit_90d_pct))/10)*10);
+  const L=38,R=265,T=17,B=108,x=i=>L+(R-L)*i/Math.max(1,rows.length-1),y=v=>B-(B-T)*v/max;
+  let out='<svg viewBox="0 0 280 136" aria-hidden="true">';
+  for(const value of [0,max/2,max])out+='<line x1="'+L+'" x2="'+R+'" y1="'+y(value)+'" y2="'+y(value)+'" stroke="#dce5e6" stroke-dasharray="3 4"/><text x="'+(L-5)+'" y="'+(y(value)+4)+'" text-anchor="end">'+value+'%</text>';
+  let previous=null;
+  rows.forEach((r,i)=>{
+    if(r.exit_90d_pct==null){previous=null;return;}
+    if(previous!=null)out+='<line x1="'+x(previous)+'" y1="'+y(rows[previous].exit_90d_pct)+'" x2="'+x(i)+'" y2="'+y(r.exit_90d_pct)+'" stroke="#10746a" stroke-width="2.5"/>';
+    out+='<circle cx="'+x(i)+'" cy="'+y(r.exit_90d_pct)+'" r="3.5" fill="#10746a"><title>'+fmtMonth(r.month_start)+': '+pct(r.exit_90d_pct)+'</title></circle>';
+    previous=i;
+  });
+  out+='<text x="'+L+'" y="130" text-anchor="start">'+fmtMonth(rows[0].month_start)+'</text>';
+  if(rows.length>1)out+='<text x="'+R+'" y="130" text-anchor="end">'+fmtMonth(rows.at(-1).month_start)+'</text>';
+  return out+'</svg>';
+}
+function comparisonRank(rows,company,dept){
+  if(!rows.length)return '<p>12 complete months required for comparison.</p>';
+  const scale=Math.max(10,...rows.map(r=>r.trailing_12m_exit_pct),company.trailing_12m_exit_pct)*1.05;
+  return rows.map(r=>{
+    const above=r.trailing_12m_exit_pct>company.trailing_12m_exit_pct;
+    return '<div class="bar-row '+(r.department===dept?'selected':'')+'"><span>'+r.department+'</span><div class="track"><div class="fill '+(above?'exception':'')+'" style="width:'+100*r.trailing_12m_exit_pct/scale+'%"></div><i class="ref" style="left:'+100*company.trailing_12m_exit_pct/scale+'%"></i></div><span class="bar-value">'+pct(r.trailing_12m_exit_pct)+(above?' ↑':'')+'</span></div>';
+  }).join("");
+}
 function render(){
   const chosen=$("month").value,dept=$("dept").value;
   const idx=months.indexOf(chosen);
   const windowStart=months[Math.max(0,idx-11)];
   const series=metrics.filter(r=>r.department===dept&&r.month_start>=windowStart&&r.month_start<=chosen);
   const cur=series.at(-1);
+  set("scope",fmtMonth(chosen)+" · "+dept);
   set("bridge",num(cur.opening_hc)+" + "+num(cur.hires)+" − "+num(cur.exits)+" = "+num(cur.closing_hc));
   const cohort=cohorts.find(r=>r.month_start===chosen&&r.department===dept);
+  const companyCohort=cohorts.find(r=>r.month_start===chosen&&r.department===all);
+  const cohortHistory=cohorts.filter(r=>r.department===dept&&r.month_start>=windowStart&&r.month_start<=chosen);
+  $("cohort-trend").innerHTML=rateTrend(cohortHistory);
+  $("cohort-compare").innerHTML=cohort.exit_90d_pct==null?"<p>No comparable rate.</p>":barRows(dept===all?[["Company",cohort.exit_90d_pct]]:[["Selected team",cohort.exit_90d_pct],["Company",companyCohort.exit_90d_pct]].filter(r=>r[1]!=null),pct,100);
+  $("series-table").innerHTML=series.map((r,i)=>{const c=cohortHistory[i];return "<tr><td>"+fmtMonth(r.month_start)+"</td><td>"+num(r.closing_hc)+"</td><td>"+num(r.hires)+"</td><td>"+num(r.exits)+"</td><td>"+num(c.early_exits)+"</td><td>"+num(c.eligible_hires)+"</td><td>"+pct(c.exit_90d_pct)+"</td></tr>";}).join("");
   set("cohort-rate",pct(cohort.exit_90d_pct));
   set("cohort-detail",cohort.eligible_hires?num(cohort.early_exits)+" early departures among "+num(cohort.eligible_hires)+" eligible hires · hire cohort departure rate through day 90.":"No fully observed hire cohorts in this window.");
   set("hc",num(cur.closing_hc));set("hc-note",signed(cur.closing_hc-cur.opening_hc)+" since prior month");
@@ -139,10 +165,14 @@ function render(){
   const early=series.reduce((s,r)=>s+r.exits_under_year,0);
   $("mix").innerHTML=total?barRows([["Voluntary",100*vol/total],["Under 1 year",100*early/total]],v=>pct(v),100):"<p>No exits recorded.</p>";
   const comparison=metrics.filter(r=>r.month_start===chosen);
-  $("comparison").innerHTML=comparison.map(r=>'<tr class="'+(r.department===dept?"focused":"")+'"><td>'+r.department+'</td><td>'+num(r.opening_hc)+'</td><td>'+num(r.hires)+'</td><td>'+num(r.exits)+'</td><td>'+num(r.closing_hc)+'</td><td>'+pct(r.monthly_exit_pct)+'</td><td>'+pct(r.trailing_12m_exit_pct)+'</td></tr>').join("");
+  $("comparison").innerHTML=comparison.map(r=>'<tr class="'+(r.department===dept?"focused":"")+'"><td>'+r.department+'</td><td>'+num(r.opening_hc)+'</td><td>'+num(r.hires)+'</td><td>'+num(r.exits)+'</td><td>'+num(r.closing_hc)+'</td><td>'+pct(r.monthly_exit_pct)+'</td><td>'+pct(r.trailing_12m_exit_pct)+'</td><td>'+num(cohorts.find(c=>c.month_start===chosen&&c.department===r.department).early_exits)+'</td><td>'+num(cohorts.find(c=>c.month_start===chosen&&c.department===r.department).eligible_hires)+'</td></tr>').join("");
   const sorted=comparison.filter(r=>r.department!==all&&r.trailing_12m_exit_pct!=null).sort((a,b)=>b.trailing_12m_exit_pct-a.trailing_12m_exit_pct);
+  const company=comparison.find(r=>r.department===all);
+  $("rank").innerHTML=comparisonRank(sorted,company,dept);
+  set("rank-description",company.trailing_12m_exit_pct==null?"Rolling 12-month exit rate unavailable for partial windows.":"Company rolling rate: "+pct(company.trailing_12m_exit_pct)+" · dashed line");
+  set("rank-note",sorted.length?"↑ = above company rate, not a target or risk prediction.":"Early windows intentionally suppress partial annual rates.");
   if(sorted.length){
-    const highest=sorted[0], company=comparison.find(r=>r.department===all);
+    const highest=sorted[0];
     set("insight",highest.department+" has the highest simulated rolling exit rate ("+pct(highest.trailing_12m_exit_pct)+", vs "+pct(company.trailing_12m_exit_pct)+" company-wide). Review tenure mix and voluntary reasons with the team before recommending changes.");
   }else set("insight","Select December 2024 or later for a full twelve-month comparison. Earlier periods are intentionally shown without annual rates.");
 }
