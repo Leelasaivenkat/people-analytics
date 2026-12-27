@@ -16,6 +16,8 @@ This is a **new practice project using entirely synthetic data**, not work perfo
 
 ## Installation and working demo
 
+**Quickest route (no installation):** download the repository ZIP from Code → Download ZIP, extract it and open `reports/dashboard.html` directly. Start with December 2025 and select Customer Operations to compare the highest simulated rolling exit rate and the mature onboarding cohort against the organization. All calculations and data are synthetic.
+
 Python 3.10+ with SQLite window-function support is recommended. No database server, API key, or third-party Python package is needed for the core pipeline.
 
 1. Clone or download this repository.
@@ -27,7 +29,7 @@ Python 3.10+ with SQLite window-function support is recommended. No database ser
    ```
 
 3. Open `reports/dashboard.html` in a browser (on macOS, `open reports/dashboard.html`). The report is fully self-contained and works offline. GitHub displays source HTML, so download or clone the file rather than expecting GitHub's file viewer to execute the dashboard.
-4. Select a month or department, review trend charts and exit reasons, and compare departments. Use the CSVs in `reports/` for further analysis or import into Power BI/Excel.
+4. Select a month or department. Start with retention pressure and the mature 90-day cohort, then confirm movements, investigate reasons and validate exact monthly values in the expandable data table. Use the CSVs in `reports/` for further analysis or import into Power BI/Excel.
 
 A generated dashboard and example CSVs are included. The screenshot above is a separate static summary that can be regenerated with `python3 -m src.preview` if matplotlib is installed.
 
@@ -135,7 +137,7 @@ These are proposed actions for the fictional scenario; no real intervention has 
 
 ## Screenshots and outputs
 
-The report preview above is generated from the same CSV output, rather than a mockup. Open the bundled `reports/dashboard.html` for filters and the additional cohort detail.
+The static summary above is generated from the same CSV output, rather than a mockup. The interactive report also ranks departments against the company rate, tracks rolling mature onboarding cohorts, provides exact monthly tables, and uses text labels alongside color. The company rate is a descriptive comparator, not a recommended target. Open the bundled `reports/dashboard.html` for filters and the additional cohort detail.
 
 ## Tests
 
@@ -145,6 +147,12 @@ node tests/smoke_dashboard.mjs   # optional dashboard logic smoke checks, Node 1
 ```
 
 The 10 Python tests exercise date boundaries, null handling, invalid inputs, determinism, annual windows, 90-day cohort eligibility and report reconciliation. The JavaScript smoke test executes the generated dashboard script against a minimal DOM shim for all department/month filter combinations; it does not replace visual cross-browser testing.
+
+The GitHub Actions workflow runs the deterministic build, Python and Node checks and verifies that committed generated outputs match the rebuild. A hosted run is not claimed until it executes on GitHub.
+
+## Feedback
+
+If you try this report, please open a repository issue with the decision you were trying to make, the selected month and department, and expected versus actual behavior. Use only synthetic data or a fictional example; do not upload employee records.
 
 ## Interview walkthrough
 
