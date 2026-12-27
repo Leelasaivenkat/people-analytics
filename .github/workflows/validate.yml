@@ -1,0 +1,23 @@
+name: Validate workforce report
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m src.generate_data
+      - run: python -m src.build
+      - run: python -m unittest discover -v
+      - run: node tests/smoke_dashboard.mjs
+      - name: Verify committed reproducible outputs
+        run: git diff --exit-code -- data/employment.csv reports/monthly_metrics.csv reports/exit_reasons.csv reports/onboarding_cohorts.csv reports/dashboard.html
