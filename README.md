@@ -1,5 +1,7 @@
 # Workforce movement & retention
 
+**Actual workflow video:** [Watch the captioned terminal walkthrough (MP4)](docs/project-walkthrough.mp4) — Actual workforce pipeline, latest complete onboarding cohorts and validation. Recorded local interaction with synthetic data; no narration.
+
 **HR Operations · HRIS reporting · SQL · Python**
 
 ## Overview
