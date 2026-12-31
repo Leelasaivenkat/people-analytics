@@ -1,0 +1,9 @@
+"metric","value"
+"fisher_p_two_sided",0.123609246392917
+"risk_difference",0.0843672456575682
+"risk_difference_ci95_lower",-0.0106258027987762
+"risk_difference_ci95_upper",0.200821014546958
+"conditional_odds_ratio",2.29607731046327
+"odds_ratio_ci95_lower",0.785395064496249
+"odds_ratio_ci95_upper",6.81768264398299
+"risk_ratio",2.09677419354839

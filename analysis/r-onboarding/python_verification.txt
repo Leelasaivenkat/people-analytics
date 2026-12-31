@@ -1,0 +1,1 @@
+PASS: exact cohort counts, two-sided Fisher hypergeometric p-value, risk difference, risk ratio, Wilson and Newcombe intervals independently reproduced.

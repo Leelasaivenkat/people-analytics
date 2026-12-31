@@ -1,0 +1,33 @@
+R version 4.6.0 (2026-04-24)
+Two-sided Fisher exact test: H0 equal early-exit odds; HA unequal odds.
+                       
+                        Early exit No early exit
+  Customer Operations           10            52
+  All other departments          9           108
+
+	Fisher's Exact Test for Count Data
+
+data:  tab
+p-value = 0.1236
+alternative hypothesis: true odds ratio is not equal to 1
+95 percent confidence interval:
+ 0.7853951 6.8176826
+sample estimates:
+odds ratio 
+  2.296077 
+
+                                      group eligible early_exits       rate
+Customer Operations     Customer Operations       62          10 0.16129032
+All other departments All other departments      117           9 0.07692308
+                      ci95_lower ci95_upper
+Customer Operations   0.09004069  0.2720634
+All other departments 0.04099517  0.1397496
+                      metric       value
+1         fisher_p_two_sided  0.12360925
+2            risk_difference  0.08436725
+3 risk_difference_ci95_lower -0.01062580
+4 risk_difference_ci95_upper  0.20082101
+5     conditional_odds_ratio  2.29607731
+6      odds_ratio_ci95_lower  0.78539506
+7      odds_ratio_ci95_upper  6.81768264
+8                 risk_ratio  2.09677419
