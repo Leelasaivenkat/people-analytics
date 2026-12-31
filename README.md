@@ -172,3 +172,7 @@ If you try this report, please open a repository issue with the decision you wer
 - Create a Power BI report from the exported metrics (not included; the existing dashboard is HTML).
 
 The project is a portfolio learning example; use the walkthrough to practice and verify the calculations before discussing it in an interview.
+
+## R hypothesis testing extension
+
+[Explore the reproducible 90-day onboarding hypothesis test in R](analysis/r-onboarding/README.md). This recently developed, AI-assisted practice extension uses the existing synthetic cohort (not employer data or evidence of prior personal R experience), reports Fisher's exact test and confidence intervals, and independently cross-checks the results in Python.
